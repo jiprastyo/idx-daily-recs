@@ -11,7 +11,7 @@
     "stop_loss": 1080.0,
     "note": "Beli 1125 / TP 1155 / SL 1080",
     "source_url": "https://ajaib.co.id/saham/rekomendasi-saham",
-    "scraped_at": "2026-12-23T13:47:37+07:00",
+    "scraped_at": "2026-12-23T23:22:31+07:00",
     "confidence": "high"
   },
   {
@@ -26,7 +26,7 @@
     "stop_loss": 450.0,
     "note": "Beli 468 / TP 480 / SL 450",
     "source_url": "https://ajaib.co.id/saham/rekomendasi-saham",
-    "scraped_at": "2026-12-23T13:47:37+07:00",
+    "scraped_at": "2026-12-23T23:22:31+07:00",
     "confidence": "high"
   },
   {
@@ -41,7 +41,7 @@
     "stop_loss": null,
     "note": "HOLD",
     "source_url": "https://www.arthasekuritas.com/upload/daily/Daily Report 2022-11-24.pdf",
-    "scraped_at": "2026-12-23T13:47:57+07:00",
+    "scraped_at": "2026-12-23T23:22:42+07:00",
     "confidence": "medium"
   },
   {
@@ -56,7 +56,7 @@
     "stop_loss": null,
     "note": "Spec BUY",
     "source_url": "https://www.arthasekuritas.com/upload/daily/Daily Report 2022-11-24.pdf",
-    "scraped_at": "2026-12-23T13:47:57+07:00",
+    "scraped_at": "2026-12-23T23:22:42+07:00",
     "confidence": "medium"
   },
   {
@@ -71,7 +71,7 @@
     "stop_loss": null,
     "note": "HOLD",
     "source_url": "https://www.arthasekuritas.com/upload/daily/Daily Report 2022-11-24.pdf",
-    "scraped_at": "2026-12-23T13:47:57+07:00",
+    "scraped_at": "2026-12-23T23:22:42+07:00",
     "confidence": "medium"
   },
   {
@@ -86,7 +86,7 @@
     "stop_loss": null,
     "note": "HOLD",
     "source_url": "https://www.arthasekuritas.com/upload/daily/Daily Report 2022-11-24.pdf",
-    "scraped_at": "2026-12-23T13:47:57+07:00",
+    "scraped_at": "2026-12-23T23:22:42+07:00",
     "confidence": "medium"
   },
   {
@@ -101,7 +101,7 @@
     "stop_loss": null,
     "note": "Direkomendasikan untuk tahan jika sudah beli sebelumnya. Indikator teknikal netral dan sentimen netral.",
     "source_url": "https://www.arthasekuritas.com/upload/daily/Daily Report 2022-11-24.pdf",
-    "scraped_at": "2026-12-23T13:47:57+07:00",
+    "scraped_at": "2026-12-23T23:22:42+07:00",
     "confidence": "medium"
   },
   {
@@ -116,7 +116,7 @@
     "stop_loss": null,
     "note": "Direkomendasikan untuk jual. Indikator teknikal menunjukkan signal jual dengan sentimen netral/negatif",
     "source_url": "https://www.arthasekuritas.com/upload/daily/Daily Report 2022-11-24.pdf",
-    "scraped_at": "2026-12-23T13:47:57+07:00",
+    "scraped_at": "2026-12-23T23:22:42+07:00",
     "confidence": "medium"
   },
   {
@@ -131,7 +131,7 @@
     "stop_loss": null,
     "note": "ADD",
     "source_url": "https://www.arthasekuritas.com/upload/daily/Daily Report 2022-11-24.pdf",
-    "scraped_at": "2026-12-23T13:47:57+07:00",
+    "scraped_at": "2026-12-23T23:22:42+07:00",
     "confidence": "medium"
   },
   {
@@ -146,7 +146,7 @@
     "stop_loss": null,
     "note": "Direkomendasikan untuk tahan jika sudah beli sebelumnya atau boleh menambah posisi kepemilikan saham,",
     "source_url": "https://www.arthasekuritas.com/upload/daily/Daily Report 2022-11-24.pdf",
-    "scraped_at": "2026-12-23T13:47:57+07:00",
+    "scraped_at": "2026-12-23T23:22:42+07:00",
     "confidence": "medium"
   },
   {
@@ -161,7 +161,7 @@
     "stop_loss": null,
     "note": "subscribe or sell any securities.",
     "source_url": "https://www.arthasekuritas.com/upload/daily/Daily Report 2022-11-24.pdf",
-    "scraped_at": "2026-12-23T13:47:57+07:00",
+    "scraped_at": "2026-12-23T23:22:42+07:00",
     "confidence": "medium"
   },
   {
@@ -176,7 +176,7 @@
     "stop_loss": null,
     "note": "Technical Research - Binaartha Sekuritas Skip to content Home Company Research Online Trading SBN e-IPO Equity IPO Bond APERD Home Company Research Online Trading SBN e-IPO Equity IPO Bond APERD Daily",
     "source_url": "https://binaartha.com/technical-research.html",
-    "scraped_at": "2026-12-23T13:47:39+07:00",
+    "scraped_at": "2026-12-23T23:22:36+07:00",
     "confidence": "medium"
   },
   {
@@ -202,11 +202,11 @@
     "ticker": "BOD",
     "action": "BUY",
     "price": null,
-    "target": 1625.0,
+    "target": 2200.0,
     "stop_loss": null,
     "note": "KB Valbury Sekuritas --> About Us Company Overview Vision, Mission & Core Values Management Corporate Governance BOD and BOC Guideline Code of Ethics Risk Management Policy Compliance and Internal Aud",
     "source_url": "https://www.kbvalbury.com/research/daily-technical-analysis",
-    "scraped_at": "2026-12-23T13:47:38+07:00",
+    "scraped_at": "2026-12-23T23:22:32+07:00",
     "confidence": "medium"
   },
   {
@@ -221,7 +221,7 @@
     "stop_loss": null,
     "note": "KIWOOM SEKURITAS INDONESIA About Us Company Information Corporate Governance Research Organization Open Account Open Account Process Trading System HTS MTS Research Market Report Daily News IPO News I",
     "source_url": "https://www.kiwoom.co.id/market/detailMarketReportMain?id=5415",
-    "scraped_at": "2026-12-23T13:48:02+07:00",
+    "scraped_at": "2026-12-23T23:22:56+07:00",
     "confidence": "medium"
   },
   {
@@ -236,7 +236,7 @@
     "stop_loss": null,
     "note": "Morning Dew 23 December 2026 | TLKM SELLS 70% STAKE IN COLLEGA TO VELA SOFTWARE GROUP FOR Rp305 B",
     "source_url": "https://minnapadi.com/files/pdf/1797985579MDEW%2023%20DECEMBER%202026.pdf",
-    "scraped_at": "2026-12-23T13:47:44+07:00",
+    "scraped_at": "2026-12-23T23:22:39+07:00",
     "confidence": "medium"
   },
   {
@@ -251,7 +251,7 @@
     "stop_loss": null,
     "note": "Morning Dew 23 December 2026 | BUY",
     "source_url": "https://minnapadi.com/files/pdf/1797985579MDEW%2023%20DECEMBER%202026.pdf",
-    "scraped_at": "2026-12-23T13:47:44+07:00",
+    "scraped_at": "2026-12-23T23:22:39+07:00",
     "confidence": "medium"
   },
   {
@@ -266,7 +266,7 @@
     "stop_loss": null,
     "note": "Morning Dew 23 December 2026 | offer or the solicitation of an offer to sell or to buy or to subscribe for securities or other financial instruments. The report has been",
     "source_url": "https://minnapadi.com/files/pdf/1797985579MDEW%2023%20DECEMBER%202026.pdf",
-    "scraped_at": "2026-12-23T13:47:44+07:00",
+    "scraped_at": "2026-12-23T23:22:39+07:00",
     "confidence": "medium"
   },
   {
@@ -281,7 +281,7 @@
     "stop_loss": null,
     "note": "Daily Report | 1 Sep 2026 – NH Korindo Sekuritas Indonesia Menu LAYANAN KAMI Berita & Riset Berita Riset Equity Riset Fixed Income Riset Perusahaan Outlook IPO E-IPO Notasi Khusus Equity Fixed Income ",
     "source_url": "https://www.nhis.co.id/id/daily-report-1-sep-2026/",
-    "scraped_at": "2026-12-23T13:47:39+07:00",
+    "scraped_at": "2026-12-23T23:22:34+07:00",
     "confidence": "medium"
   },
   {
@@ -296,7 +296,7 @@
     "stop_loss": null,
     "note": "Welcome to Phillip Sekuritas Indonesia --> --> 021-57900900 [email protected] Open An Account Single button Language English Indonesian --> --> Tentang Kami Tentang Kami Profil Sejarah Jaringan Global",
     "source_url": "https://www.phillip.co.id/",
-    "scraped_at": "2026-12-23T13:47:40+07:00",
+    "scraped_at": "2026-12-23T23:22:34+07:00",
     "confidence": "low"
   },
   {
@@ -311,7 +311,7 @@
     "stop_loss": null,
     "note": "Samuel Daily Research 23 December 2026 - Samuel Sekuritas Indonesia Skip to content HOME ABOUT US Profile Corporate Governance Corporate Social Responsibility Annual Financial Reports Career Stay Conn",
     "source_url": "https://samuel.co.id/research-reports/samuel-daily-research-23-december-2026/",
-    "scraped_at": "2026-12-23T13:47:37+07:00",
+    "scraped_at": "2026-12-23T23:22:33+07:00",
     "confidence": "medium"
   },
   {
@@ -326,7 +326,7 @@
     "stop_loss": null,
     "note": "viewOutlook: Economic and Equity Outlook for 2026 - When Stability Becomes a Catalyst | reduce US GDP by 0.8%, and",
     "source_url": "https://shinhansekuritas.co.id/file/outlook/Economic-and-Equity-Outlook-for-When-Stability-Becomes-a-Catalyst.pdf",
-    "scraped_at": "2026-12-23T13:47:49+07:00",
+    "scraped_at": "2026-12-23T23:22:44+07:00",
     "confidence": "medium"
   },
   {
@@ -341,7 +341,7 @@
     "stop_loss": null,
     "note": "viewOutlook: Economic and Equity Outlook for 2026 - When Stability Becomes a Catalyst | stability: inflation remains well contained below 3%, supporting household purchasing power and anchoring growth",
     "source_url": "https://shinhansekuritas.co.id/file/outlook/Economic-and-Equity-Outlook-for-When-Stability-Becomes-a-Catalyst.pdf",
-    "scraped_at": "2026-12-23T13:47:49+07:00",
+    "scraped_at": "2026-12-23T23:22:44+07:00",
     "confidence": "medium"
   },
   {
@@ -356,7 +356,7 @@
     "stop_loss": null,
     "note": "viewOutlook: Economic and Equity Outlook for 2026 - When Stability Becomes a Catalyst | should remain relatively defensive, supported by resilient household spending. On the FX front, the rupiah is likely to remain range-bound, supported by macro stability but",
     "source_url": "https://shinhansekuritas.co.id/file/outlook/Economic-and-Equity-Outlook-for-When-Stability-Becomes-a-Catalyst.pdf",
-    "scraped_at": "2026-12-23T13:47:49+07:00",
+    "scraped_at": "2026-12-23T23:22:44+07:00",
     "confidence": "medium"
   },
   {
@@ -371,7 +371,7 @@
     "stop_loss": null,
     "note": "viewOutlook: Economic and Equity Outlook for 2026 - When Stability Becomes a Catalyst | momentum may be incremental rather than bold that reflecting fiscal constraints and coalition politics. The absence of abrupt policy shifts reduces tail risks and supports a",
     "source_url": "https://shinhansekuritas.co.id/file/outlook/Economic-and-Equity-Outlook-for-When-Stability-Becomes-a-Catalyst.pdf",
-    "scraped_at": "2026-12-23T13:47:49+07:00",
+    "scraped_at": "2026-12-23T23:22:44+07:00",
     "confidence": "medium"
   },
   {
@@ -386,7 +386,7 @@
     "stop_loss": null,
     "note": "viewOutlook: Economic and Equity Outlook for 2026 - When Stability Becomes a Catalyst | obtained by normalizing the accumulated responses by the standard deviation",
     "source_url": "https://shinhansekuritas.co.id/file/outlook/Economic-and-Equity-Outlook-for-When-Stability-Becomes-a-Catalyst.pdf",
-    "scraped_at": "2026-12-23T13:47:49+07:00",
+    "scraped_at": "2026-12-23T23:22:44+07:00",
     "confidence": "medium"
   },
   {
@@ -401,7 +401,7 @@
     "stop_loss": null,
     "note": "viewOutlook: Economic and Equity Outlook for 2026 - When Stability Becomes a Catalyst | estimated using a VAR model in first differences. The accumulated IRF captures",
     "source_url": "https://shinhansekuritas.co.id/file/outlook/Economic-and-Equity-Outlook-for-When-Stability-Becomes-a-Catalyst.pdf",
-    "scraped_at": "2026-12-23T13:47:49+07:00",
+    "scraped_at": "2026-12-23T23:22:44+07:00",
     "confidence": "medium"
   },
   {
@@ -416,7 +416,7 @@
     "stop_loss": null,
     "note": "viewOutlook: Economic and Equity Outlook for 2026 - When Stability Becomes a Catalyst | The financing mix for 2026 reveals a strategic pivot toward domestic markets and reduced",
     "source_url": "https://shinhansekuritas.co.id/file/outlook/Economic-and-Equity-Outlook-for-When-Stability-Becomes-a-Catalyst.pdf",
-    "scraped_at": "2026-12-23T13:47:49+07:00",
+    "scraped_at": "2026-12-23T23:22:44+07:00",
     "confidence": "medium"
   },
   {
@@ -431,7 +431,7 @@
     "stop_loss": null,
     "note": "viewOutlook: Economic and Equity Outlook for 2026 - When Stability Becomes a Catalyst | Foreign Investors Recorded Net Buy of IDR3.23 Trillion",
     "source_url": "https://shinhansekuritas.co.id/file/outlook/Economic-and-Equity-Outlook-for-When-Stability-Becomes-a-Catalyst.pdf",
-    "scraped_at": "2026-12-23T13:47:49+07:00",
+    "scraped_at": "2026-12-23T23:22:44+07:00",
     "confidence": "medium"
   },
   {
@@ -446,7 +446,7 @@
     "stop_loss": null,
     "note": "viewOutlook: Economic and Equity Outlook for 2026 - When Stability Becomes a Catalyst | on some goods, are expected to reduce imports from China and impact Chinese exporters' profitability.",
     "source_url": "https://shinhansekuritas.co.id/file/outlook/Economic-and-Equity-Outlook-for-When-Stability-Becomes-a-Catalyst.pdf",
-    "scraped_at": "2026-12-23T13:47:49+07:00",
+    "scraped_at": "2026-12-23T23:22:44+07:00",
     "confidence": "medium"
   },
   {
@@ -461,7 +461,7 @@
     "stop_loss": null,
     "note": "viewOutlook: Economic and Equity Outlook for 2026 - When Stability Becomes a Catalyst | It can act as a mediator, a neutral manufacturing base, or a bridge between blocs (e.g., BRICS and the West).",
     "source_url": "https://shinhansekuritas.co.id/file/outlook/Economic-and-Equity-Outlook-for-When-Stability-Becomes-a-Catalyst.pdf",
-    "scraped_at": "2026-12-23T13:47:49+07:00",
+    "scraped_at": "2026-12-23T23:22:44+07:00",
     "confidence": "medium"
   },
   {
@@ -476,7 +476,7 @@
     "stop_loss": null,
     "note": "viewOutlook: Economic and Equity Outlook for 2026 - When Stability Becomes a Catalyst | Additionally, foreign direct investment",
     "source_url": "https://shinhansekuritas.co.id/file/outlook/Economic-and-Equity-Outlook-for-When-Stability-Becomes-a-Catalyst.pdf",
-    "scraped_at": "2026-12-23T13:47:49+07:00",
+    "scraped_at": "2026-12-23T23:22:44+07:00",
     "confidence": "medium"
   },
   {
@@ -491,7 +491,7 @@
     "stop_loss": null,
     "note": "viewOutlook: Economic and Equity Outlook for 2026 - When Stability Becomes a Catalyst | Net buy (sell) - IDR tn",
     "source_url": "https://shinhansekuritas.co.id/file/outlook/Economic-and-Equity-Outlook-for-When-Stability-Becomes-a-Catalyst.pdf",
-    "scraped_at": "2026-12-23T13:47:49+07:00",
+    "scraped_at": "2026-12-23T23:22:44+07:00",
     "confidence": "medium"
   },
   {
@@ -506,7 +506,7 @@
     "stop_loss": null,
     "note": "viewOutlook: Economic and Equity Outlook for 2026 - When Stability Becomes a Catalyst | as household purchasing power improves and monetary conditions ease. A potential rate-cut cycle in",
     "source_url": "https://shinhansekuritas.co.id/file/outlook/Economic-and-Equity-Outlook-for-When-Stability-Becomes-a-Catalyst.pdf",
-    "scraped_at": "2026-12-23T13:47:49+07:00",
+    "scraped_at": "2026-12-23T23:22:44+07:00",
     "confidence": "medium"
   },
   {
@@ -521,7 +521,7 @@
     "stop_loss": null,
     "note": "viewOutlook: Economic and Equity Outlook for 2026 - When Stability Becomes a Catalyst | quality should remain intact, positioning BBCA as a core defensive holding with upside leverage to",
     "source_url": "https://shinhansekuritas.co.id/file/outlook/Economic-and-Equity-Outlook-for-When-Stability-Becomes-a-Catalyst.pdf",
-    "scraped_at": "2026-12-23T13:47:49+07:00",
+    "scraped_at": "2026-12-23T23:22:44+07:00",
     "confidence": "medium"
   },
   {
@@ -536,7 +536,7 @@
     "stop_loss": null,
     "note": "viewOutlook: Economic and Equity Outlook for 2026 - When Stability Becomes a Catalyst | Major Shareholders:",
     "source_url": "https://shinhansekuritas.co.id/file/outlook/Economic-and-Equity-Outlook-for-When-Stability-Becomes-a-Catalyst.pdf",
-    "scraped_at": "2026-12-23T13:47:49+07:00",
+    "scraped_at": "2026-12-23T23:22:44+07:00",
     "confidence": "medium"
   },
   {
@@ -551,7 +551,7 @@
     "stop_loss": null,
     "note": "viewOutlook: Economic and Equity Outlook for 2026 - When Stability Becomes a Catalyst | sustain earnings momentum and outperform even in a subdued macroeconomic environment.",
     "source_url": "https://shinhansekuritas.co.id/file/outlook/Economic-and-Equity-Outlook-for-When-Stability-Becomes-a-Catalyst.pdf",
-    "scraped_at": "2026-12-23T13:47:49+07:00",
+    "scraped_at": "2026-12-23T23:22:44+07:00",
     "confidence": "medium"
   },
   {
@@ -566,7 +566,7 @@
     "stop_loss": null,
     "note": "viewOutlook: Economic and Equity Outlook for 2026 - When Stability Becomes a Catalyst | Valuation. We reiterate our Buy rating on ICBP with a target price of IDR 11,300, representing 42.1%",
     "source_url": "https://shinhansekuritas.co.id/file/outlook/Economic-and-Equity-Outlook-for-When-Stability-Becomes-a-Catalyst.pdf",
-    "scraped_at": "2026-12-23T13:47:49+07:00",
+    "scraped_at": "2026-12-23T23:22:44+07:00",
     "confidence": "medium"
   },
   {
@@ -581,7 +581,7 @@
     "stop_loss": null,
     "note": "viewOutlook: Economic and Equity Outlook for 2026 - When Stability Becomes a Catalyst | contraction in GPM to 47.9% (vs. 48.5% in 9M24), alongside an increase in selling expenses to IDR 1.82 trillion (+10.3%",
     "source_url": "https://shinhansekuritas.co.id/file/outlook/Economic-and-Equity-Outlook-for-When-Stability-Becomes-a-Catalyst.pdf",
-    "scraped_at": "2026-12-23T13:47:49+07:00",
+    "scraped_at": "2026-12-23T23:22:44+07:00",
     "confidence": "medium"
   },
   {
@@ -596,7 +596,7 @@
     "stop_loss": null,
     "note": "viewOutlook: Economic and Equity Outlook for 2026 - When Stability Becomes a Catalyst | Valuation. We maintain a Buy rating on ACES with a target price of IDR 520, representing 30.0% upside and implying an",
     "source_url": "https://shinhansekuritas.co.id/file/outlook/Economic-and-Equity-Outlook-for-When-Stability-Becomes-a-Catalyst.pdf",
-    "scraped_at": "2026-12-23T13:47:49+07:00",
+    "scraped_at": "2026-12-23T23:22:44+07:00",
     "confidence": "medium"
   },
   {
@@ -611,7 +611,7 @@
     "stop_loss": null,
     "note": "viewOutlook: Economic and Equity Outlook for 2026 - When Stability Becomes a Catalyst | (+1.8% YoY). 9M25 marked a clear turning point, driven by a rebound in average selling prices across the value",
     "source_url": "https://shinhansekuritas.co.id/file/outlook/Economic-and-Equity-Outlook-for-When-Stability-Becomes-a-Catalyst.pdf",
-    "scraped_at": "2026-12-23T13:47:49+07:00",
+    "scraped_at": "2026-12-23T23:22:44+07:00",
     "confidence": "medium"
   },
   {
@@ -626,7 +626,7 @@
     "stop_loss": null,
     "note": "viewOutlook: Economic and Equity Outlook for 2026 - When Stability Becomes a Catalyst | JPFA: Momentum Builds as Strategy Takes Hold",
     "source_url": "https://shinhansekuritas.co.id/file/outlook/Economic-and-Equity-Outlook-for-When-Stability-Becomes-a-Catalyst.pdf",
-    "scraped_at": "2026-12-23T13:47:49+07:00",
+    "scraped_at": "2026-12-23T23:22:44+07:00",
     "confidence": "medium"
   },
   {
@@ -641,7 +641,7 @@
     "stop_loss": null,
     "note": "viewOutlook: Economic and Equity Outlook for 2026 - When Stability Becomes a Catalyst | previously reduced GPS imports, have effectively reset the supply baseline. For JPFA, this supportive environment is",
     "source_url": "https://shinhansekuritas.co.id/file/outlook/Economic-and-Equity-Outlook-for-When-Stability-Becomes-a-Catalyst.pdf",
-    "scraped_at": "2026-12-23T13:47:49+07:00",
+    "scraped_at": "2026-12-23T23:22:44+07:00",
     "confidence": "medium"
   },
   {
@@ -656,7 +656,7 @@
     "stop_loss": null,
     "note": "viewOutlook: Economic and Equity Outlook for 2026 - When Stability Becomes a Catalyst | expected to keep average selling prices well above production costs, reducing the severe price volatility that has historically",
     "source_url": "https://shinhansekuritas.co.id/file/outlook/Economic-and-Equity-Outlook-for-When-Stability-Becomes-a-Catalyst.pdf",
-    "scraped_at": "2026-12-23T13:47:49+07:00",
+    "scraped_at": "2026-12-23T23:22:44+07:00",
     "confidence": "medium"
   },
   {
@@ -671,7 +671,7 @@
     "stop_loss": null,
     "note": "viewOutlook: Economic and Equity Outlook for 2026 - When Stability Becomes a Catalyst | and a higher share of value-added processed products, further reinforcing the structural quality of earnings.",
     "source_url": "https://shinhansekuritas.co.id/file/outlook/Economic-and-Equity-Outlook-for-When-Stability-Becomes-a-Catalyst.pdf",
-    "scraped_at": "2026-12-23T13:47:49+07:00",
+    "scraped_at": "2026-12-23T23:22:44+07:00",
     "confidence": "medium"
   },
   {
@@ -686,7 +686,7 @@
     "stop_loss": null,
     "note": "viewOutlook: Economic and Equity Outlook for 2026 - When Stability Becomes a Catalyst | Valuation. We maintain our Buy rating on JPFA with a target price of IDR 3,200, implying a FY26F P/E of 9.1x, or +1.5",
     "source_url": "https://shinhansekuritas.co.id/file/outlook/Economic-and-Equity-Outlook-for-When-Stability-Becomes-a-Catalyst.pdf",
-    "scraped_at": "2026-12-23T13:47:49+07:00",
+    "scraped_at": "2026-12-23T23:22:44+07:00",
     "confidence": "medium"
   },
   {
@@ -701,7 +701,7 @@
     "stop_loss": null,
     "note": "viewOutlook: Economic and Equity Outlook for 2025 - Investment Opportunities in the Dynamic World | trade-offs, such as reduced electricity and energy subsidies or an increase in VAT to 12% to finance such programs.",
     "source_url": "https://shinhansekuritas.co.id/file/outlook/Looking-at-Indonesia-Investment-Opportunities-in-the-Dynamic-World.pdf",
-    "scraped_at": "2026-12-23T13:47:52+07:00",
+    "scraped_at": "2026-12-23T23:22:48+07:00",
     "confidence": "medium"
   },
   {
@@ -716,7 +716,7 @@
     "stop_loss": null,
     "note": "viewOutlook: Economic and Equity Outlook for 2025 - Investment Opportunities in the Dynamic World | selective VAT increase and a 6.5% rise in the minimum wage set to boost household consumption,",
     "source_url": "https://shinhansekuritas.co.id/file/outlook/Looking-at-Indonesia-Investment-Opportunities-in-the-Dynamic-World.pdf",
-    "scraped_at": "2026-12-23T13:47:52+07:00",
+    "scraped_at": "2026-12-23T23:22:48+07:00",
     "confidence": "medium"
   },
   {
@@ -731,7 +731,7 @@
     "stop_loss": null,
     "note": "viewOutlook: Economic and Equity Outlook for 2025 - Investment Opportunities in the Dynamic World | term. Increased household consumption means that economic resources (for",
     "source_url": "https://shinhansekuritas.co.id/file/outlook/Looking-at-Indonesia-Investment-Opportunities-in-the-Dynamic-World.pdf",
-    "scraped_at": "2026-12-23T13:47:52+07:00",
+    "scraped_at": "2026-12-23T23:22:48+07:00",
     "confidence": "medium"
   },
   {
@@ -746,7 +746,7 @@
     "stop_loss": null,
     "note": "viewOutlook: Economic and Equity Outlook for 2025 - Investment Opportunities in the Dynamic World | historical average at 14.8x. We are overweight in the sector that exposed to the several positive factor such as low",
     "source_url": "https://shinhansekuritas.co.id/file/outlook/Looking-at-Indonesia-Investment-Opportunities-in-the-Dynamic-World.pdf",
-    "scraped_at": "2026-12-23T13:47:52+07:00",
+    "scraped_at": "2026-12-23T23:22:48+07:00",
     "confidence": "medium"
   },
   {
@@ -761,7 +761,7 @@
     "stop_loss": null,
     "note": "viewOutlook: Economic and Equity Outlook for 2025 - Investment Opportunities in the Dynamic World | Foreign Investors Recorded Net Buy of IDR4.65 Trillion",
     "source_url": "https://shinhansekuritas.co.id/file/outlook/Looking-at-Indonesia-Investment-Opportunities-in-the-Dynamic-World.pdf",
-    "scraped_at": "2026-12-23T13:47:52+07:00",
+    "scraped_at": "2026-12-23T23:22:48+07:00",
     "confidence": "medium"
   },
   {
@@ -776,7 +776,7 @@
     "stop_loss": null,
     "note": "viewOutlook: Economic and Equity Outlook for 2025 - Investment Opportunities in the Dynamic World | Onshore Investors Became the Biggest Net Buyers in 2025",
     "source_url": "https://shinhansekuritas.co.id/file/outlook/Looking-at-Indonesia-Investment-Opportunities-in-the-Dynamic-World.pdf",
-    "scraped_at": "2026-12-23T13:47:52+07:00",
+    "scraped_at": "2026-12-23T23:22:48+07:00",
     "confidence": "medium"
   },
   {
@@ -791,7 +791,7 @@
     "stop_loss": null,
     "note": "viewOutlook: Economic and Equity Outlook for 2025 - Investment Opportunities in the Dynamic World | market in China when most non-Asian investors are Underweight China and Overweight US.",
     "source_url": "https://shinhansekuritas.co.id/file/outlook/Looking-at-Indonesia-Investment-Opportunities-in-the-Dynamic-World.pdf",
-    "scraped_at": "2026-12-23T13:47:52+07:00",
+    "scraped_at": "2026-12-23T23:22:48+07:00",
     "confidence": "medium"
   },
   {
@@ -806,7 +806,7 @@
     "stop_loss": null,
     "note": "viewOutlook: Economic and Equity Outlook for 2025 - Investment Opportunities in the Dynamic World | export growth. Additionally, foreign",
     "source_url": "https://shinhansekuritas.co.id/file/outlook/Looking-at-Indonesia-Investment-Opportunities-in-the-Dynamic-World.pdf",
-    "scraped_at": "2026-12-23T13:47:52+07:00",
+    "scraped_at": "2026-12-23T23:22:48+07:00",
     "confidence": "medium"
   },
   {
@@ -821,7 +821,7 @@
     "stop_loss": null,
     "note": "viewOutlook: Economic and Equity Outlook for 2025 - Investment Opportunities in the Dynamic World | Net buy (sell) - IDR tn",
     "source_url": "https://shinhansekuritas.co.id/file/outlook/Looking-at-Indonesia-Investment-Opportunities-in-the-Dynamic-World.pdf",
-    "scraped_at": "2026-12-23T13:47:52+07:00",
+    "scraped_at": "2026-12-23T23:22:48+07:00",
     "confidence": "medium"
   },
   {
@@ -836,7 +836,7 @@
     "stop_loss": null,
     "note": "viewOutlook: Economic and Equity Outlook for 2025 - Investment Opportunities in the Dynamic World | housing, water, electricity, and household fuels (-9.16% MoM) has increased disposable income,",
     "source_url": "https://shinhansekuritas.co.id/file/outlook/Looking-at-Indonesia-Investment-Opportunities-in-the-Dynamic-World.pdf",
-    "scraped_at": "2026-12-23T13:47:52+07:00",
+    "scraped_at": "2026-12-23T23:22:48+07:00",
     "confidence": "medium"
   },
   {
@@ -851,7 +851,7 @@
     "stop_loss": null,
     "note": "viewOutlook: Economic and Equity Outlook for 2025 - Investment Opportunities in the Dynamic World | over 50% of Indonesia’s GDP. We call Buy on ICBP as our top picks in this sector.",
     "source_url": "https://shinhansekuritas.co.id/file/outlook/Looking-at-Indonesia-Investment-Opportunities-in-the-Dynamic-World.pdf",
-    "scraped_at": "2026-12-23T13:47:52+07:00",
+    "scraped_at": "2026-12-23T23:22:48+07:00",
     "confidence": "medium"
   },
   {
@@ -866,7 +866,7 @@
     "stop_loss": null,
     "note": "viewOutlook: Economic and Equity Outlook for 2025 - Investment Opportunities in the Dynamic World | another positive factor that will contribute to the better profitability and operational efficiency. We call Buy on BBCA, BMRI,",
     "source_url": "https://shinhansekuritas.co.id/file/outlook/Looking-at-Indonesia-Investment-Opportunities-in-the-Dynamic-World.pdf",
-    "scraped_at": "2026-12-23T13:47:52+07:00",
+    "scraped_at": "2026-12-23T23:22:48+07:00",
     "confidence": "medium"
   },
   {
@@ -881,7 +881,7 @@
     "stop_loss": null,
     "note": "viewOutlook: Economic and Equity Outlook for 2025 - Investment Opportunities in the Dynamic World | government measures, such as a 50% discount on electricity tariffs for low-power households in January and February 2025,",
     "source_url": "https://shinhansekuritas.co.id/file/outlook/Looking-at-Indonesia-Investment-Opportunities-in-the-Dynamic-World.pdf",
-    "scraped_at": "2026-12-23T13:47:52+07:00",
+    "scraped_at": "2026-12-23T23:22:48+07:00",
     "confidence": "medium"
   },
   {
@@ -896,7 +896,7 @@
     "stop_loss": null,
     "note": "viewOutlook: Economic and Equity Outlook for 2025 - Investment Opportunities in the Dynamic World | Major Shareholders:",
     "source_url": "https://shinhansekuritas.co.id/file/outlook/Looking-at-Indonesia-Investment-Opportunities-in-the-Dynamic-World.pdf",
-    "scraped_at": "2026-12-23T13:47:52+07:00",
+    "scraped_at": "2026-12-23T23:22:48+07:00",
     "confidence": "medium"
   },
   {
@@ -911,7 +911,7 @@
     "stop_loss": null,
     "note": "viewOutlook: Economic and Equity Outlook for 2025 - Investment Opportunities in the Dynamic World | creditors’ ability to meet debt obligations. Additionally, the bank’s risk coverage remains robust, as",
     "source_url": "https://shinhansekuritas.co.id/file/outlook/Looking-at-Indonesia-Investment-Opportunities-in-the-Dynamic-World.pdf",
-    "scraped_at": "2026-12-23T13:47:52+07:00",
+    "scraped_at": "2026-12-23T23:22:48+07:00",
     "confidence": "medium"
   },
   {
@@ -926,7 +926,7 @@
     "stop_loss": null,
     "note": "viewOutlook: Economic and Equity Outlook for 2025 - Investment Opportunities in the Dynamic World | allowing for sustained FMCG spending. Additionally, government policies remain favorable, with a",
     "source_url": "https://shinhansekuritas.co.id/file/outlook/Looking-at-Indonesia-Investment-Opportunities-in-the-Dynamic-World.pdf",
-    "scraped_at": "2026-12-23T13:47:52+07:00",
+    "scraped_at": "2026-12-23T23:22:48+07:00",
     "confidence": "medium"
   },
   {
@@ -941,7 +941,7 @@
     "stop_loss": null,
     "note": "viewOutlook: Economic and Equity Outlook for 2025 - Investment Opportunities in the Dynamic World | affordability and ICBP’s dominant market position. Additionally, product development and innovation in",
     "source_url": "https://shinhansekuritas.co.id/file/outlook/Looking-at-Indonesia-Investment-Opportunities-in-the-Dynamic-World.pdf",
-    "scraped_at": "2026-12-23T13:47:52+07:00",
+    "scraped_at": "2026-12-23T23:22:48+07:00",
     "confidence": "medium"
   },
   {
@@ -956,7 +956,7 @@
     "stop_loss": null,
     "note": "viewOutlook: Economic and Equity Outlook for 2025 - Investment Opportunities in the Dynamic World | government stimulus supporting household consumption. With inflation stabilizing and economic growth",
     "source_url": "https://shinhansekuritas.co.id/file/outlook/Looking-at-Indonesia-Investment-Opportunities-in-the-Dynamic-World.pdf",
-    "scraped_at": "2026-12-23T13:47:52+07:00",
+    "scraped_at": "2026-12-23T23:22:48+07:00",
     "confidence": "medium"
   },
   {
@@ -971,7 +971,7 @@
     "stop_loss": null,
     "note": "viewOutlook: Economic and Equity Outlook for 2025 - Investment Opportunities in the Dynamic World | remaining on track, ICBP’s earnings outlook remains resilient. We maintain our Buy rating with a TP of",
     "source_url": "https://shinhansekuritas.co.id/file/outlook/Looking-at-Indonesia-Investment-Opportunities-in-the-Dynamic-World.pdf",
-    "scraped_at": "2026-12-23T13:47:52+07:00",
+    "scraped_at": "2026-12-23T23:22:48+07:00",
     "confidence": "medium"
   },
   {
@@ -986,7 +986,7 @@
     "stop_loss": null,
     "note": "viewOutlook: Economic and Equity Outlook for 2025 - Investment Opportunities in the Dynamic World | Holdings,",
     "source_url": "https://shinhansekuritas.co.id/file/outlook/Looking-at-Indonesia-Investment-Opportunities-in-the-Dynamic-World.pdf",
-    "scraped_at": "2026-12-23T13:47:52+07:00",
+    "scraped_at": "2026-12-23T23:22:48+07:00",
     "confidence": "medium"
   },
   {
@@ -1001,7 +1001,7 @@
     "stop_loss": null,
     "note": "viewOutlook: Economic and Equity Outlook for 2025 - Investment Opportunities in the Dynamic World | Additionally, the government’s selective implementation of the 12% VAT increase in 2025, which",
     "source_url": "https://shinhansekuritas.co.id/file/outlook/Looking-at-Indonesia-Investment-Opportunities-in-the-Dynamic-World.pdf",
-    "scraped_at": "2026-12-23T13:47:52+07:00",
+    "scraped_at": "2026-12-23T23:22:48+07:00",
     "confidence": "medium"
   },
   {
@@ -1016,7 +1016,7 @@
     "stop_loss": null,
     "note": "viewOutlook: Economic and Equity Outlook for 2025 - Investment Opportunities in the Dynamic World | expected to be completed by 1Q25, ensuring minimal disruption. Additionally, ACES is ramping up its",
     "source_url": "https://shinhansekuritas.co.id/file/outlook/Looking-at-Indonesia-Investment-Opportunities-in-the-Dynamic-World.pdf",
-    "scraped_at": "2026-12-23T13:47:52+07:00",
+    "scraped_at": "2026-12-23T23:22:48+07:00",
     "confidence": "medium"
   },
   {
@@ -1031,7 +1031,7 @@
     "stop_loss": null,
     "note": "viewOutlook: Economic and Equity Outlook for 2025 - Investment Opportunities in the Dynamic World | operational efficiencies provide a strong foundation for resilience. We maintain our Buy rating with a TP",
     "source_url": "https://shinhansekuritas.co.id/file/outlook/Looking-at-Indonesia-Investment-Opportunities-in-the-Dynamic-World.pdf",
-    "scraped_at": "2026-12-23T13:47:52+07:00",
+    "scraped_at": "2026-12-23T23:22:48+07:00",
     "confidence": "medium"
   },
   {
@@ -1046,7 +1046,7 @@
     "stop_loss": null,
     "note": "viewOutlook: Economic and Equity Outlook for 2025 - Investment Opportunities in the Dynamic World | providing additional price stability. On the demand side, the USDA estimates that Indonesia’s livestock",
     "source_url": "https://shinhansekuritas.co.id/file/outlook/Looking-at-Indonesia-Investment-Opportunities-in-the-Dynamic-World.pdf",
-    "scraped_at": "2026-12-23T13:47:52+07:00",
+    "scraped_at": "2026-12-23T23:22:48+07:00",
     "confidence": "medium"
   },
   {
@@ -1061,7 +1061,7 @@
     "stop_loss": null,
     "note": "viewOutlook: Economic and Equity Outlook for 2025 - Investment Opportunities in the Dynamic World | Additionally, the government’s planned adjustment of the Government Purchase Price (HPP) for feed corn",
     "source_url": "https://shinhansekuritas.co.id/file/outlook/Looking-at-Indonesia-Investment-Opportunities-in-the-Dynamic-World.pdf",
-    "scraped_at": "2026-12-23T13:47:52+07:00",
+    "scraped_at": "2026-12-23T23:22:48+07:00",
     "confidence": "medium"
   },
   {
@@ -1076,7 +1076,7 @@
     "stop_loss": null,
     "note": "viewOutlook: Economic and Equity Outlook for 2025 - Investment Opportunities in the Dynamic World | industry, holding a commanding 32% market share in poultry feed production capacity and 38% DOC",
     "source_url": "https://shinhansekuritas.co.id/file/outlook/Looking-at-Indonesia-Investment-Opportunities-in-the-Dynamic-World.pdf",
-    "scraped_at": "2026-12-23T13:47:52+07:00",
+    "scraped_at": "2026-12-23T23:22:48+07:00",
     "confidence": "medium"
   },
   {
@@ -1091,7 +1091,7 @@
     "stop_loss": null,
     "note": "viewOutlook: Economic and Equity Outlook for 2025 - Investment Opportunities in the Dynamic World | expanding processed food segment. We maintain our Buy rating with a TP of IDR 5,900, reflecting 23.9x",
     "source_url": "https://shinhansekuritas.co.id/file/outlook/Looking-at-Indonesia-Investment-Opportunities-in-the-Dynamic-World.pdf",
-    "scraped_at": "2026-12-23T13:47:52+07:00",
+    "scraped_at": "2026-12-23T23:22:48+07:00",
     "confidence": "medium"
   },
   {
@@ -1106,8 +1106,113 @@
     "stop_loss": null,
     "note": "viewOutlook: Economic and Equity Outlook for 2025 - Investment Opportunities in the Dynamic World | and lower-than-expected Broiler and DOC average selling prices.",
     "source_url": "https://shinhansekuritas.co.id/file/outlook/Looking-at-Indonesia-Investment-Opportunities-in-the-Dynamic-World.pdf",
-    "scraped_at": "2026-12-23T13:47:52+07:00",
+    "scraped_at": "2026-12-23T23:22:48+07:00",
     "confidence": "medium"
+  },
+  {
+    "id": "33ec5b5df73c",
+    "date": "2026-12-23",
+    "source": "yt_rhb",
+    "source_name": "RHB Sekuritas Indonesia",
+    "ticker": "GOTO",
+    "action": "N/A",
+    "price": null,
+    "target": null,
+    "stop_loss": null,
+    "note": "YT: Valuasi GOTO Setelah Cetak Profit Pertama, Lucurkan GOTO AI, dan Buyback Rp3,5 T",
+    "source_url": "https://www.youtube.com/watch?v=AekYGZUgAxg",
+    "scraped_at": "2026-12-23T23:23:02+07:00",
+    "confidence": "low"
+  },
+  {
+    "id": "f9702236d18b",
+    "date": "2026-12-23",
+    "source": "yt_mirae",
+    "source_name": "Mirae Asset Sekuritas Indonesia",
+    "ticker": "MAPS",
+    "action": "N/A",
+    "price": null,
+    "target": null,
+    "stop_loss": null,
+    "note": "YT: 투자의 미래를 발견, 미래에셋증권 MAPS #Shorts",
+    "source_url": "https://www.youtube.com/watch?v=Qg1F8bScAcw",
+    "scraped_at": "2026-12-23T23:23:02+07:00",
+    "confidence": "low"
+  },
+  {
+    "id": "e0f9169f7eb7",
+    "date": "2026-12-23",
+    "source": "yt_maybank",
+    "source_name": "Maybank Sekuritas Indonesia",
+    "ticker": "BRPT",
+    "action": "N/A",
+    "price": null,
+    "target": null,
+    "stop_loss": null,
+    "note": "YT: BRPT Pimpin Grup Prajogo Topang IHSG, Kok Masih Merah?",
+    "source_url": "https://www.youtube.com/watch?v=uO5McuYMdsI",
+    "scraped_at": "2026-12-23T23:23:03+07:00",
+    "confidence": "low"
+  },
+  {
+    "id": "92e4b874cd00",
+    "date": "2026-12-23",
+    "source": "yt_maybank",
+    "source_name": "Maybank Sekuritas Indonesia",
+    "ticker": "TIGER",
+    "action": "N/A",
+    "price": null,
+    "target": null,
+    "stop_loss": null,
+    "note": "YT: 🔴 Jelang Liburan Panjang, IHSG Masih Melawan! Ada Apa dengan Saham Grup Prajogo? | TIGER INSIGHTS",
+    "source_url": "https://www.youtube.com/watch?v=UDxUDLUmVC0",
+    "scraped_at": "2026-12-23T23:23:03+07:00",
+    "confidence": "low"
+  },
+  {
+    "id": "6eb7fbc9a769",
+    "date": "2026-12-23",
+    "source": "yt_sinarmas",
+    "source_name": "Sinarmas Sekuritas",
+    "ticker": "SBN",
+    "action": "N/A",
+    "price": null,
+    "target": null,
+    "stop_loss": null,
+    "note": "YT: Duet Maut Pasar: Rupiah Rp18.420 &Yield SBN Bertahan di 8,1%!",
+    "source_url": "https://www.youtube.com/watch?v=Z8c2M9dn9VI",
+    "scraped_at": "2026-12-23T23:23:03+07:00",
+    "confidence": "low"
+  },
+  {
+    "id": "e863bd725f68",
+    "date": "2026-12-23",
+    "source": "yt_kaf",
+    "source_name": "KAF Sekuritas Indonesia",
+    "ticker": "MID",
+    "action": "N/A",
+    "price": null,
+    "target": null,
+    "stop_loss": null,
+    "note": "YT: MID WEEK OUTLOOK",
+    "source_url": "https://www.youtube.com/watch?v=0uKVUaJHJ4M",
+    "scraped_at": "2026-12-23T23:23:04+07:00",
+    "confidence": "low"
+  },
+  {
+    "id": "00ce3efdb760",
+    "date": "2026-12-23",
+    "source": "yt_kaf",
+    "source_name": "KAF Sekuritas Indonesia",
+    "ticker": "WEEK",
+    "action": "N/A",
+    "price": null,
+    "target": null,
+    "stop_loss": null,
+    "note": "YT: MID WEEK OUTLOOK",
+    "source_url": "https://www.youtube.com/watch?v=0uKVUaJHJ4M",
+    "scraped_at": "2026-12-23T23:23:04+07:00",
+    "confidence": "low"
   },
   {
     "id": "1fb9cb7ace0d",
@@ -2246,7 +2351,7 @@
     "stop_loss": null,
     "note": "Morning Dew 22 December 2026 | holder the entitlement to purchase one new share at an exercise price of Rp52 per share. In this",
     "source_url": "https://minnapadi.com/files/pdf/1797899279MDEW%2022%20DECEMBER%202026.pdf",
-    "scraped_at": "2026-12-23T13:47:47+07:00",
+    "scraped_at": "2026-12-23T23:22:41+07:00",
     "confidence": "medium"
   },
   {
@@ -2261,7 +2366,7 @@
     "stop_loss": null,
     "note": "Morning Dew 22 December 2026 | rights are those whose names are recorded in the Register of Shareholders (DPS) as of February 19,",
     "source_url": "https://minnapadi.com/files/pdf/1797899279MDEW%2022%20DECEMBER%202026.pdf",
-    "scraped_at": "2026-12-23T13:47:47+07:00",
+    "scraped_at": "2026-12-23T23:22:41+07:00",
     "confidence": "medium"
   },
   {
@@ -2276,7 +2381,7 @@
     "stop_loss": null,
     "note": "Morning Dew 22 December 2026 | which holds a 38.54% stake in PACK, has committed to exercising all of its rights, subscribing to",
     "source_url": "https://minnapadi.com/files/pdf/1797899279MDEW%2022%20DECEMBER%202026.pdf",
-    "scraped_at": "2026-12-23T13:47:47+07:00",
+    "scraped_at": "2026-12-23T23:22:41+07:00",
     "confidence": "medium"
   },
   {
@@ -2291,7 +2396,7 @@
     "stop_loss": null,
     "note": "Morning Dew 22 December 2026 | 28.35 new shares. However, EEP’s obligation as a standby buyer will cease once the total funds",
     "source_url": "https://minnapadi.com/files/pdf/1797899279MDEW%2022%20DECEMBER%202026.pdf",
-    "scraped_at": "2026-12-23T13:47:47+07:00",
+    "scraped_at": "2026-12-23T23:22:41+07:00",
     "confidence": "medium"
   },
   {
@@ -2306,7 +2411,7 @@
     "stop_loss": null,
     "note": "Morning Dew 22 December 2026 | received by the company, including those from additional subscriptions, reach Rp7.39 T, or the",
     "source_url": "https://minnapadi.com/files/pdf/1797899279MDEW%2022%20DECEMBER%202026.pdf",
-    "scraped_at": "2026-12-23T13:47:47+07:00",
+    "scraped_at": "2026-12-23T23:22:41+07:00",
     "confidence": "medium"
   },
   {
@@ -2321,7 +2426,7 @@
     "stop_loss": null,
     "note": "Morning Dew 22 December 2026 | used to repay loans and fund DDL transactions. Meanwhile, shareholders who choose not to exercise",
     "source_url": "https://minnapadi.com/files/pdf/1797899279MDEW%2022%20DECEMBER%202026.pdf",
-    "scraped_at": "2026-12-23T13:47:47+07:00",
+    "scraped_at": "2026-12-23T23:22:41+07:00",
     "confidence": "medium"
   },
   {
@@ -2336,7 +2441,7 @@
     "stop_loss": null,
     "note": "Morning Dew 22 December 2026 | materials for household natural gas networks in four regencies—Bogor, Tangerang, Bekasi, and",
     "source_url": "https://minnapadi.com/files/pdf/1797899279MDEW%2022%20DECEMBER%202026.pdf",
-    "scraped_at": "2026-12-23T13:47:47+07:00",
+    "scraped_at": "2026-12-23T23:22:41+07:00",
     "confidence": "medium"
   },
   {
@@ -2351,7 +2456,7 @@
     "stop_loss": null,
     "note": "Morning Dew 22 December 2026 | corporate action, KOTA’s major shareholder, PT DMS Investama (DMSI), which holds a 324.35% stake",
     "source_url": "https://minnapadi.com/files/pdf/1797899279MDEW%2022%20DECEMBER%202026.pdf",
-    "scraped_at": "2026-12-23T13:47:47+07:00",
+    "scraped_at": "2026-12-23T23:22:41+07:00",
     "confidence": "medium"
   },
   {
@@ -2366,7 +2471,7 @@
     "stop_loss": null,
     "note": "Morning Dew 22 December 2026 | exercise value reaching approximately Rp1.24 T. DMSI also acts as a standby buyer for a maximum of",
     "source_url": "https://minnapadi.com/files/pdf/1797899279MDEW%2022%20DECEMBER%202026.pdf",
-    "scraped_at": "2026-12-23T13:47:47+07:00",
+    "scraped_at": "2026-12-23T23:22:41+07:00",
     "confidence": "medium"
   },
   {
@@ -2381,7 +2486,7 @@
     "stop_loss": null,
     "note": "Morning Dew 22 December 2026 | Sleman, Yogyakarta. The project is integrated with existing pipeline gas serving 1,015 households",
     "source_url": "https://minnapadi.com/files/pdf/1797899279MDEW%2022%20DECEMBER%202026.pdf",
-    "scraped_at": "2026-12-23T13:47:47+07:00",
+    "scraped_at": "2026-12-23T23:22:41+07:00",
     "confidence": "medium"
   },
   {
@@ -2396,7 +2501,7 @@
     "stop_loss": null,
     "note": "Morning Dew 22 December 2026 | BUY",
     "source_url": "https://minnapadi.com/files/pdf/1797899279MDEW%2022%20DECEMBER%202026.pdf",
-    "scraped_at": "2026-12-23T13:47:47+07:00",
+    "scraped_at": "2026-12-23T23:22:41+07:00",
     "confidence": "medium"
   },
   {
@@ -2411,7 +2516,7 @@
     "stop_loss": null,
     "note": "Morning Dew 22 December 2026 | offer or the solicitation of an offer to sell or to buy or to subscribe for securities or other financial instruments. The report has been",
     "source_url": "https://minnapadi.com/files/pdf/1797899279MDEW%2022%20DECEMBER%202026.pdf",
-    "scraped_at": "2026-12-23T13:47:47+07:00",
+    "scraped_at": "2026-12-23T23:22:41+07:00",
     "confidence": "medium"
   },
   {
@@ -2426,7 +2531,7 @@
     "stop_loss": null,
     "note": "YT: 스마트 SCM(공급망 관리), 진화의 시대 #대한항공 #팬오션｜애널리스트리포트｜2026.12.22(화)",
     "source_url": "https://www.youtube.com/watch?v=xFIsb7XRQYU",
-    "scraped_at": "2026-12-22T23:31:43+07:00",
+    "scraped_at": "2026-12-23T23:23:02+07:00",
     "confidence": "low"
   },
   {
@@ -2441,7 +2546,7 @@
     "stop_loss": null,
     "note": "YT: 🔴 IHSG Stagnan, Blue Chip & Big Banks Berpotensi Lanjutkan Momentum? | TIGER INSIGHTS",
     "source_url": "https://www.youtube.com/watch?v=ylKWxxY43wI",
-    "scraped_at": "2026-12-22T23:31:44+07:00",
+    "scraped_at": "2026-12-23T23:23:03+07:00",
     "confidence": "low"
   },
   {
@@ -2486,7 +2591,7 @@
     "stop_loss": null,
     "note": "YT: Rights Issue PACK 2027: Jadwal, Rasio, dan Risiko Dilusi",
     "source_url": "https://www.youtube.com/watch?v=u-_ArC8VDdE",
-    "scraped_at": "2026-12-22T23:31:45+07:00",
+    "scraped_at": "2026-12-23T23:23:04+07:00",
     "confidence": "low"
   },
   {
@@ -2501,7 +2606,7 @@
     "stop_loss": null,
     "note": "YT: market update 22 Dec 2026, Dividen BBRI & BMRI Cum Date 30 Desember, IHSG Hari Ini Melemah",
     "source_url": "https://www.youtube.com/watch?v=HG0OnNCfohI",
-    "scraped_at": "2026-12-22T23:31:45+07:00",
+    "scraped_at": "2026-12-23T23:23:04+07:00",
     "confidence": "low"
   },
   {
@@ -2516,7 +2621,7 @@
     "stop_loss": null,
     "note": "YT: market update 22 Dec 2026, Dividen BBRI & BMRI Cum Date 30 Desember, IHSG Hari Ini Melemah",
     "source_url": "https://www.youtube.com/watch?v=HG0OnNCfohI",
-    "scraped_at": "2026-12-22T23:31:45+07:00",
+    "scraped_at": "2026-12-23T23:23:04+07:00",
     "confidence": "low"
   },
   {
@@ -2771,7 +2876,7 @@
     "stop_loss": null,
     "note": "Morning Dew 21 December 2026 | TLKM SELLS THREE HOTELS TO HOTEL INDONESIA NATOUR FOR Rp394.67 B",
     "source_url": "https://minnapadi.com/files/pdf/1797788576MDEW%2021%20DECEMBER%202026.pdf",
-    "scraped_at": "2026-12-23T13:47:49+07:00",
+    "scraped_at": "2026-12-23T23:22:44+07:00",
     "confidence": "medium"
   },
   {
@@ -2786,7 +2891,7 @@
     "stop_loss": null,
     "note": "Morning Dew 21 December 2026 | PT Nexora Energy Infrastructure Tbk. (DOOH) secured a Rp1.88 T shareholder loan from its",
     "source_url": "https://minnapadi.com/files/pdf/1797788576MDEW%2021%20DECEMBER%202026.pdf",
-    "scraped_at": "2026-12-23T13:47:49+07:00",
+    "scraped_at": "2026-12-23T23:22:44+07:00",
     "confidence": "medium"
   },
   {
@@ -2801,7 +2906,7 @@
     "stop_loss": null,
     "note": "Morning Dew 21 December 2026 | controlling shareholder PT Sinergi Internasional Investama (SII), drawn under a broader facility of up",
     "source_url": "https://minnapadi.com/files/pdf/1797788576MDEW%2021%20DECEMBER%202026.pdf",
-    "scraped_at": "2026-12-23T13:47:49+07:00",
+    "scraped_at": "2026-12-23T23:22:44+07:00",
     "confidence": "medium"
   },
   {
@@ -2816,7 +2921,7 @@
     "stop_loss": null,
     "note": "Morning Dew 21 December 2026 | conditional share subscription agreement (CSSA) with Metaside Global Holding Pte. Ltd. to acquire",
     "source_url": "https://minnapadi.com/files/pdf/1797788576MDEW%2021%20DECEMBER%202026.pdf",
-    "scraped_at": "2026-12-23T13:47:49+07:00",
+    "scraped_at": "2026-12-23T23:22:44+07:00",
     "confidence": "medium"
   },
   {
@@ -2831,7 +2936,7 @@
     "stop_loss": null,
     "note": "Morning Dew 21 December 2026 | development through both working capital and capital expenditure. Existing shareholders are",
     "source_url": "https://minnapadi.com/files/pdf/1797788576MDEW%2021%20DECEMBER%202026.pdf",
-    "scraped_at": "2026-12-23T13:47:49+07:00",
+    "scraped_at": "2026-12-23T23:22:44+07:00",
     "confidence": "medium"
   },
   {
@@ -2846,7 +2951,7 @@
     "stop_loss": null,
     "note": "Morning Dew 21 December 2026 | given for rights issue participants. IRSX controlling shareholder, PT Matra Tri Abadi, has committed to",
     "source_url": "https://minnapadi.com/files/pdf/1797788576MDEW%2021%20DECEMBER%202026.pdf",
-    "scraped_at": "2026-12-23T13:47:49+07:00",
+    "scraped_at": "2026-12-23T23:22:44+07:00",
     "confidence": "medium"
   },
   {
@@ -2861,7 +2966,7 @@
     "stop_loss": null,
     "note": "Morning Dew 21 December 2026 | exercising its rights in full and acting as standby buyer for unsubscribed shares. However,",
     "source_url": "https://minnapadi.com/files/pdf/1797788576MDEW%2021%20DECEMBER%202026.pdf",
-    "scraped_at": "2026-12-23T13:47:49+07:00",
+    "scraped_at": "2026-12-23T23:22:44+07:00",
     "confidence": "medium"
   },
   {
@@ -2876,7 +2981,7 @@
     "stop_loss": null,
     "note": "Morning Dew 21 December 2026 | BUY",
     "source_url": "https://minnapadi.com/files/pdf/1797788576MDEW%2021%20DECEMBER%202026.pdf",
-    "scraped_at": "2026-12-23T13:47:49+07:00",
+    "scraped_at": "2026-12-23T23:22:44+07:00",
     "confidence": "medium"
   },
   {
@@ -2891,7 +2996,7 @@
     "stop_loss": null,
     "note": "Morning Dew 21 December 2026 | offer or the solicitation of an offer to sell or to buy or to subscribe for securities or other financial instruments. The report has been",
     "source_url": "https://minnapadi.com/files/pdf/1797788576MDEW%2021%20DECEMBER%202026.pdf",
-    "scraped_at": "2026-12-23T13:47:49+07:00",
+    "scraped_at": "2026-12-23T23:22:44+07:00",
     "confidence": "medium"
   },
   {
@@ -3746,7 +3851,7 @@
     "stop_loss": null,
     "note": "Hartadinata Abadi (HRTA IJ)   BUY / TP: IDR:2,500 (+90.8%)   Analyst: Erdji Herlando <br style=\"font-family: Arial, Verdana, sans-serif; font-siz",
     "source_url": "https://www.yuanta.co.id/",
-    "scraped_at": "2026-12-23T13:47:38+07:00",
+    "scraped_at": "2026-12-23T23:22:33+07:00",
     "confidence": "medium"
   },
   {
@@ -3761,7 +3866,7 @@
     "stop_loss": null,
     "note": "YT: 🔴 IHSG Ditutup Menguat & Transaksi Naik! Efek Rebalancing atau Rebound Sesaat? | TIGER INSIGHTS",
     "source_url": "https://www.youtube.com/watch?v=ONtpqOKQxCA",
-    "scraped_at": "2026-12-22T23:31:44+07:00",
+    "scraped_at": "2026-12-23T23:23:03+07:00",
     "confidence": "low"
   },
   {
@@ -3776,7 +3881,7 @@
     "stop_loss": null,
     "note": "YT: Sanksi Ditunda, Tenggat Tetap!Bagaimana Nasib 83 Emiten BEI Ini?",
     "source_url": "https://www.youtube.com/watch?v=VSWF7zSu2yE",
-    "scraped_at": "2026-12-22T23:31:44+07:00",
+    "scraped_at": "2026-12-23T23:23:03+07:00",
     "confidence": "low"
   },
   {
@@ -3791,7 +3896,7 @@
     "stop_loss": null,
     "note": "YT: IHSG Hari Ini: 14 Saham Keluar FTSE, TBIG Turun BRIS Naik",
     "source_url": "https://www.youtube.com/watch?v=Aq5aFKhvOBg",
-    "scraped_at": "2026-12-22T23:31:45+07:00",
+    "scraped_at": "2026-12-23T23:23:04+07:00",
     "confidence": "low"
   },
   {
@@ -3806,7 +3911,7 @@
     "stop_loss": null,
     "note": "YT: IHSG Hari Ini: 14 Saham Keluar FTSE, TBIG Turun BRIS Naik",
     "source_url": "https://www.youtube.com/watch?v=Aq5aFKhvOBg",
-    "scraped_at": "2026-12-22T23:31:45+07:00",
+    "scraped_at": "2026-12-23T23:23:04+07:00",
     "confidence": "low"
   },
   {
@@ -3821,7 +3926,7 @@
     "stop_loss": null,
     "note": "YT: IHSG Hari Ini: 14 Saham Keluar FTSE, TBIG Turun BRIS Naik",
     "source_url": "https://www.youtube.com/watch?v=Aq5aFKhvOBg",
-    "scraped_at": "2026-12-22T23:31:45+07:00",
+    "scraped_at": "2026-12-23T23:23:04+07:00",
     "confidence": "low"
   },
   {
@@ -4076,7 +4181,7 @@
     "stop_loss": null,
     "note": "Morning Dew 18 December 2026 | offering electronic products and household appliances.",
     "source_url": "https://minnapadi.com/files/pdf/1797549936MDEW%2018%20DECEMBER%202026.pdf",
-    "scraped_at": "2026-12-23T13:47:52+07:00",
+    "scraped_at": "2026-12-23T23:22:46+07:00",
     "confidence": "medium"
   },
   {
@@ -4091,7 +4196,7 @@
     "stop_loss": null,
     "note": "Morning Dew 18 December 2026 | offer or the solicitation of an offer to sell or to buy or to subscribe for securities or other financial instruments. The report has been",
     "source_url": "https://minnapadi.com/files/pdf/1797549936MDEW%2018%20DECEMBER%202026.pdf",
-    "scraped_at": "2026-12-23T13:47:52+07:00",
+    "scraped_at": "2026-12-23T23:22:46+07:00",
     "confidence": "medium"
   },
   {
@@ -4946,7 +5051,7 @@
     "stop_loss": null,
     "note": "YT: PT Folago Global Nusantara Tbk (IRSX) resmi meluncurkan Folara AI!",
     "source_url": "https://www.youtube.com/watch?v=0nfHL7xi70c",
-    "scraped_at": "2026-12-22T23:31:43+07:00",
+    "scraped_at": "2026-12-23T23:23:02+07:00",
     "confidence": "low"
   },
   {
@@ -4961,7 +5066,7 @@
     "stop_loss": null,
     "note": "YT: PT Folago Global Nusantara Tbk (IRSX) resmi meluncurkan Folara AI!",
     "source_url": "https://www.youtube.com/watch?v=0nfHL7xi70c",
-    "scraped_at": "2026-12-22T23:31:43+07:00",
+    "scraped_at": "2026-12-23T23:23:02+07:00",
     "confidence": "low"
   },
   {
@@ -4976,7 +5081,7 @@
     "stop_loss": null,
     "note": "YT: 2027년 글로벌 IT·인프라｜2027리서치포럼｜2026.12.18(금)",
     "source_url": "https://www.youtube.com/watch?v=aSqH7mFuNlQ",
-    "scraped_at": "2026-12-22T23:31:43+07:00",
+    "scraped_at": "2026-12-23T23:23:02+07:00",
     "confidence": "low"
   },
   {
@@ -6161,7 +6266,7 @@
     "stop_loss": null,
     "note": "Morning Dew 17 December 2026 | amounting to Rp5 T from its controlling shareholder, PT Penajam Makmur Jaya (PMJ), with a 9-year",
     "source_url": "https://minnapadi.com/files/pdf/1797464121MDEW%2017%20DECEMBER%202026.pdf",
-    "scraped_at": "2026-12-23T13:47:54+07:00",
+    "scraped_at": "2026-12-23T23:22:48+07:00",
     "confidence": "medium"
   },
   {
@@ -6176,7 +6281,7 @@
     "stop_loss": null,
     "note": "Morning Dew 17 December 2026 | Nusantara Energi, acquired a 90% stake in SET. SET holds a Mining Business License (IUP) for",
     "source_url": "https://minnapadi.com/files/pdf/1797464121MDEW%2017%20DECEMBER%202026.pdf",
-    "scraped_at": "2026-12-23T13:47:54+07:00",
+    "scraped_at": "2026-12-23T23:22:48+07:00",
     "confidence": "medium"
   },
   {
@@ -6191,7 +6296,7 @@
     "stop_loss": null,
     "note": "Morning Dew 17 December 2026 | specified shareholding threshold. To mitigate the risk of delays or cancellation, WGSH is preparing a",
     "source_url": "https://minnapadi.com/files/pdf/1797464121MDEW%2017%20DECEMBER%202026.pdf",
-    "scraped_at": "2026-12-23T13:47:54+07:00",
+    "scraped_at": "2026-12-23T23:22:48+07:00",
     "confidence": "medium"
   },
   {
@@ -6206,7 +6311,7 @@
     "stop_loss": null,
     "note": "Morning Dew 17 December 2026 | rights issue, with the new investor expected to act as a standby buyer.",
     "source_url": "https://minnapadi.com/files/pdf/1797464121MDEW%2017%20DECEMBER%202026.pdf",
-    "scraped_at": "2026-12-23T13:47:54+07:00",
+    "scraped_at": "2026-12-23T23:22:48+07:00",
     "confidence": "medium"
   },
   {
@@ -6221,7 +6326,7 @@
     "stop_loss": null,
     "note": "Morning Dew 17 December 2026 | household needs and support increasingly diverseconsumer lifestyles, consistent with its positioning",
     "source_url": "https://minnapadi.com/files/pdf/1797464121MDEW%2017%20DECEMBER%202026.pdf",
-    "scraped_at": "2026-12-23T13:47:54+07:00",
+    "scraped_at": "2026-12-23T23:22:48+07:00",
     "confidence": "medium"
   },
   {
@@ -6236,7 +6341,7 @@
     "stop_loss": null,
     "note": "Morning Dew 17 December 2026 | HOLD",
     "source_url": "https://minnapadi.com/files/pdf/1797464121MDEW%2017%20DECEMBER%202026.pdf",
-    "scraped_at": "2026-12-23T13:47:54+07:00",
+    "scraped_at": "2026-12-23T23:22:48+07:00",
     "confidence": "medium"
   },
   {
@@ -6251,7 +6356,7 @@
     "stop_loss": null,
     "note": "Morning Dew 17 December 2026 | offer or the solicitation of an offer to sell or to buy or to subscribe for securities or other financial instruments. The report has been",
     "source_url": "https://minnapadi.com/files/pdf/1797464121MDEW%2017%20DECEMBER%202026.pdf",
-    "scraped_at": "2026-12-23T13:47:54+07:00",
+    "scraped_at": "2026-12-23T23:22:48+07:00",
     "confidence": "medium"
   },
   {
@@ -6311,7 +6416,7 @@
     "stop_loss": null,
     "note": "YT: IHSG Hari Ini Turun, TRGU dan AREA Malah Naik 25% Lebih",
     "source_url": "https://www.youtube.com/watch?v=ZoahjrsL8gE",
-    "scraped_at": "2026-12-22T23:31:45+07:00",
+    "scraped_at": "2026-12-23T23:23:04+07:00",
     "confidence": "low"
   },
   {
@@ -6326,7 +6431,7 @@
     "stop_loss": null,
     "note": "YT: IHSG Hari Ini Turun, TRGU dan AREA Malah Naik 25% Lebih",
     "source_url": "https://www.youtube.com/watch?v=ZoahjrsL8gE",
-    "scraped_at": "2026-12-22T23:31:45+07:00",
+    "scraped_at": "2026-12-23T23:23:04+07:00",
     "confidence": "low"
   },
   {
@@ -8861,7 +8966,7 @@
     "stop_loss": null,
     "note": "YT: Valuasi GOTO Setelah Cetak Profit Pertama, Luncurkan GOTO AI, dan Buyback Rp3,5 T",
     "source_url": "https://www.youtube.com/watch?v=XcFnVmPxWds",
-    "scraped_at": "2026-12-22T23:31:43+07:00",
+    "scraped_at": "2026-12-23T23:23:02+07:00",
     "confidence": "low"
   },
   {
@@ -9011,7 +9116,7 @@
     "stop_loss": null,
     "note": "YT: MPR Tetapkan Andi Amran Sulaiman Jadi Wapres, Bagaimana Respons Pasar?",
     "source_url": "https://www.youtube.com/watch?v=uNflnUluD40",
-    "scraped_at": "2026-12-22T23:31:44+07:00",
+    "scraped_at": "2026-12-23T23:23:03+07:00",
     "confidence": "low"
   },
   {
@@ -11711,7 +11816,7 @@
     "stop_loss": null,
     "note": "YT: Kondisi Kelas Menengah Indonesia & Prospek Bisnis BRI ke Depan",
     "source_url": "https://www.youtube.com/watch?v=R7GM-KnDLjA",
-    "scraped_at": "2026-12-22T23:31:43+07:00",
+    "scraped_at": "2026-12-23T23:23:02+07:00",
     "confidence": "low"
   },
   {
@@ -13106,7 +13211,7 @@
     "stop_loss": null,
     "note": "YT: Penjualan Motor Meroket 13,84% di November, Daya Beli RI Bangkit?",
     "source_url": "https://www.youtube.com/watch?v=jKr_jhGqPMQ",
-    "scraped_at": "2026-12-22T23:31:44+07:00",
+    "scraped_at": "2026-12-23T23:23:03+07:00",
     "confidence": "low"
   },
   {
@@ -13121,7 +13226,7 @@
     "stop_loss": null,
     "note": "YT: Market Update 10 Des part 2-BREN Buyback Rp2 Triliun, GRPM Batal Diakuisisi, IHSG Hijau",
     "source_url": "https://www.youtube.com/watch?v=Ji5Z1d9mxdI",
-    "scraped_at": "2026-12-22T23:31:45+07:00",
+    "scraped_at": "2026-12-23T23:23:04+07:00",
     "confidence": "low"
   },
   {
@@ -13136,7 +13241,7 @@
     "stop_loss": null,
     "note": "YT: Market Update 10 Des part 2-BREN Buyback Rp2 Triliun, GRPM Batal Diakuisisi, IHSG Hijau",
     "source_url": "https://www.youtube.com/watch?v=Ji5Z1d9mxdI",
-    "scraped_at": "2026-12-22T23:31:45+07:00",
+    "scraped_at": "2026-12-23T23:23:04+07:00",
     "confidence": "low"
   },
   {
@@ -14441,7 +14546,7 @@
     "stop_loss": null,
     "note": "YT: Market Update 9 Dec part 1- SMCB Go Private, Tender Offer Rp960 per Saham! Delisting dari BEI",
     "source_url": "https://www.youtube.com/watch?v=U7FV_ocl7hg",
-    "scraped_at": "2026-12-22T23:31:45+07:00",
+    "scraped_at": "2026-12-23T23:23:04+07:00",
     "confidence": "low"
   },
   {
@@ -14456,7 +14561,7 @@
     "stop_loss": null,
     "note": "YT: Market Update 9 Dec part 1- SMCB Go Private, Tender Offer Rp960 per Saham! Delisting dari BEI",
     "source_url": "https://www.youtube.com/watch?v=U7FV_ocl7hg",
-    "scraped_at": "2026-12-22T23:31:45+07:00",
+    "scraped_at": "2026-12-23T23:23:04+07:00",
     "confidence": "low"
   },
   {
@@ -15821,7 +15926,7 @@
     "stop_loss": null,
     "note": "YT: Market update 8 Dec 2026 part 2 - ERAA Tuntaskan Buyback Rp366 M, NOBU Siapkan Buyback Rp50 M",
     "source_url": "https://www.youtube.com/watch?v=SU6Irgmpv38",
-    "scraped_at": "2026-12-22T23:31:45+07:00",
+    "scraped_at": "2026-12-23T23:23:04+07:00",
     "confidence": "low"
   },
   {
@@ -15836,7 +15941,7 @@
     "stop_loss": null,
     "note": "YT: Market update 8 Dec 2026 part 2 - ERAA Tuntaskan Buyback Rp366 M, NOBU Siapkan Buyback Rp50 M",
     "source_url": "https://www.youtube.com/watch?v=SU6Irgmpv38",
-    "scraped_at": "2026-12-22T23:31:45+07:00",
+    "scraped_at": "2026-12-23T23:23:04+07:00",
     "confidence": "low"
   },
   {
@@ -15851,7 +15956,7 @@
     "stop_loss": null,
     "note": "YT: Market update 8 dec 2026 part 1-DEWA Menang Tender PTBA Rp4,2 Triliun! IHSG Hijau Semua Sektor",
     "source_url": "https://www.youtube.com/watch?v=ioMCXhChVOc",
-    "scraped_at": "2026-12-22T23:31:45+07:00",
+    "scraped_at": "2026-12-23T23:23:04+07:00",
     "confidence": "low"
   },
   {
@@ -15866,7 +15971,7 @@
     "stop_loss": null,
     "note": "YT: Market update 8 dec 2026 part 1-DEWA Menang Tender PTBA Rp4,2 Triliun! IHSG Hijau Semua Sektor",
     "source_url": "https://www.youtube.com/watch?v=ioMCXhChVOc",
-    "scraped_at": "2026-12-22T23:31:45+07:00",
+    "scraped_at": "2026-12-23T23:23:04+07:00",
     "confidence": "low"
   },
   {
@@ -16106,7 +16211,7 @@
     "stop_loss": null,
     "note": "Unilever Indonesia (UNVR IJ)   HOLD / TP: IDR:1,560 (-4.9%)   Analyst: Erdji Herlando <br style=\"font-family: Arial, Verdana, sans-serif; font-si",
     "source_url": "https://www.yuanta.co.id/",
-    "scraped_at": "2026-12-23T13:47:38+07:00",
+    "scraped_at": "2026-12-23T23:22:33+07:00",
     "confidence": "medium"
   },
   {
@@ -16121,7 +16226,7 @@
     "stop_loss": null,
     "note": "Erajaya Swasembada (ERAA IJ)   BUY / TP: IDR:810 (+52.8%)   Analyst: Erdji Herlando <br style=\"font-family: Arial, Verdana, sans-serif; font-size",
     "source_url": "https://www.yuanta.co.id/",
-    "scraped_at": "2026-12-23T13:47:38+07:00",
+    "scraped_at": "2026-12-23T23:22:33+07:00",
     "confidence": "medium"
   },
   {
@@ -16271,7 +16376,7 @@
     "stop_loss": null,
     "note": "YT: Market update 7 Dec part 2-Dividen CFIN Yield 11,3% & BSBK 5,6%, Cum Date Pekan Depan",
     "source_url": "https://www.youtube.com/watch?v=SbDRZBcTt6A",
-    "scraped_at": "2026-12-22T23:31:45+07:00",
+    "scraped_at": "2026-12-23T23:23:04+07:00",
     "confidence": "low"
   },
   {
@@ -16286,7 +16391,7 @@
     "stop_loss": null,
     "note": "YT: Market update 7 Dec part 2-Dividen CFIN Yield 11,3% & BSBK 5,6%, Cum Date Pekan Depan",
     "source_url": "https://www.youtube.com/watch?v=SbDRZBcTt6A",
-    "scraped_at": "2026-12-22T23:31:45+07:00",
+    "scraped_at": "2026-12-23T23:23:04+07:00",
     "confidence": "low"
   },
   {
@@ -19151,7 +19256,7 @@
     "stop_loss": null,
     "note": "Perusahaan Gas Negara (PGAS IJ)   BUY / TP: IDR:2,640 (+66.0%)   Analyst: Chandra Pasaribu <br style=\"font-family: Arial, Verdana, sans-serif; fo",
     "source_url": "https://www.yuanta.co.id/",
-    "scraped_at": "2026-12-23T13:47:38+07:00",
+    "scraped_at": "2026-12-23T23:22:33+07:00",
     "confidence": "medium"
   },
   {
