@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T13:56:23+07:00",
+  "generated_at": "2026-12-24T23:13:00+07:00",
   "trading_day": "2026-12-24",
   "records": [
     {
@@ -14,7 +14,7 @@
       "stop_loss": 1080.0,
       "note": "Beli 1125 / TP 1155 / SL 1080",
       "source_url": "https://ajaib.co.id/saham/rekomendasi-saham",
-      "scraped_at": "2026-12-24T13:55:49+07:00",
+      "scraped_at": "2026-12-24T23:12:25+07:00",
       "confidence": "high"
     },
     {
@@ -29,7 +29,7 @@
       "stop_loss": 450.0,
       "note": "Beli 468 / TP 480 / SL 450",
       "source_url": "https://ajaib.co.id/saham/rekomendasi-saham",
-      "scraped_at": "2026-12-24T13:55:49+07:00",
+      "scraped_at": "2026-12-24T23:12:25+07:00",
       "confidence": "high"
     },
     {
@@ -44,7 +44,7 @@
       "stop_loss": null,
       "note": "HOLD",
       "source_url": "https://www.arthasekuritas.com/upload/daily/Daily Report 2022-11-24.pdf",
-      "scraped_at": "2026-12-24T13:55:58+07:00",
+      "scraped_at": "2026-12-24T23:12:35+07:00",
       "confidence": "medium"
     },
     {
@@ -59,7 +59,7 @@
       "stop_loss": null,
       "note": "Spec BUY",
       "source_url": "https://www.arthasekuritas.com/upload/daily/Daily Report 2022-11-24.pdf",
-      "scraped_at": "2026-12-24T13:55:58+07:00",
+      "scraped_at": "2026-12-24T23:12:35+07:00",
       "confidence": "medium"
     },
     {
@@ -74,7 +74,7 @@
       "stop_loss": null,
       "note": "HOLD",
       "source_url": "https://www.arthasekuritas.com/upload/daily/Daily Report 2022-11-24.pdf",
-      "scraped_at": "2026-12-24T13:55:58+07:00",
+      "scraped_at": "2026-12-24T23:12:35+07:00",
       "confidence": "medium"
     },
     {
@@ -89,7 +89,7 @@
       "stop_loss": null,
       "note": "HOLD",
       "source_url": "https://www.arthasekuritas.com/upload/daily/Daily Report 2022-11-24.pdf",
-      "scraped_at": "2026-12-24T13:55:58+07:00",
+      "scraped_at": "2026-12-24T23:12:35+07:00",
       "confidence": "medium"
     },
     {
@@ -104,7 +104,7 @@
       "stop_loss": null,
       "note": "Direkomendasikan untuk tahan jika sudah beli sebelumnya. Indikator teknikal netral dan sentimen netral.",
       "source_url": "https://www.arthasekuritas.com/upload/daily/Daily Report 2022-11-24.pdf",
-      "scraped_at": "2026-12-24T13:55:58+07:00",
+      "scraped_at": "2026-12-24T23:12:35+07:00",
       "confidence": "medium"
     },
     {
@@ -119,7 +119,7 @@
       "stop_loss": null,
       "note": "Direkomendasikan untuk jual. Indikator teknikal menunjukkan signal jual dengan sentimen netral/negatif",
       "source_url": "https://www.arthasekuritas.com/upload/daily/Daily Report 2022-11-24.pdf",
-      "scraped_at": "2026-12-24T13:55:58+07:00",
+      "scraped_at": "2026-12-24T23:12:35+07:00",
       "confidence": "medium"
     },
     {
@@ -134,7 +134,7 @@
       "stop_loss": null,
       "note": "ADD",
       "source_url": "https://www.arthasekuritas.com/upload/daily/Daily Report 2022-11-24.pdf",
-      "scraped_at": "2026-12-24T13:55:58+07:00",
+      "scraped_at": "2026-12-24T23:12:35+07:00",
       "confidence": "medium"
     },
     {
@@ -149,7 +149,7 @@
       "stop_loss": null,
       "note": "Direkomendasikan untuk tahan jika sudah beli sebelumnya atau boleh menambah posisi kepemilikan saham,",
       "source_url": "https://www.arthasekuritas.com/upload/daily/Daily Report 2022-11-24.pdf",
-      "scraped_at": "2026-12-24T13:55:58+07:00",
+      "scraped_at": "2026-12-24T23:12:35+07:00",
       "confidence": "medium"
     },
     {
@@ -164,7 +164,7 @@
       "stop_loss": null,
       "note": "subscribe or sell any securities.",
       "source_url": "https://www.arthasekuritas.com/upload/daily/Daily Report 2022-11-24.pdf",
-      "scraped_at": "2026-12-24T13:55:58+07:00",
+      "scraped_at": "2026-12-24T23:12:35+07:00",
       "confidence": "medium"
     },
     {
@@ -194,7 +194,7 @@
       "stop_loss": null,
       "note": "KB Valbury Sekuritas --> About Us Company Overview Vision, Mission & Core Values Management Corporate Governance BOD and BOC Guideline Code of Ethics Risk Management Policy Compliance and Internal Aud",
       "source_url": "https://www.kbvalbury.com/research/daily-technical-analysis",
-      "scraped_at": "2026-12-24T13:55:50+07:00",
+      "scraped_at": "2026-12-24T23:12:25+07:00",
       "confidence": "medium"
     },
     {
@@ -209,7 +209,7 @@
       "stop_loss": null,
       "note": "KIWOOM SEKURITAS INDONESIA About Us Company Information Corporate Governance Research Organization Open Account Open Account Process Trading System HTS MTS Research Market Report Daily News IPO News I",
       "source_url": "https://www.kiwoom.co.id/market/detailMarketReportMain?id=5415",
-      "scraped_at": "2026-12-24T13:56:08+07:00",
+      "scraped_at": "2026-12-24T23:12:45+07:00",
       "confidence": "medium"
     },
     {
@@ -224,7 +224,7 @@
       "stop_loss": null,
       "note": "Daily Report | 1 Sep 2026 – NH Korindo Sekuritas Indonesia Menu LAYANAN KAMI Berita & Riset Berita Riset Equity Riset Fixed Income Riset Perusahaan Outlook IPO E-IPO Notasi Khusus Equity Fixed Income ",
       "source_url": "https://www.nhis.co.id/id/daily-report-1-sep-2026/",
-      "scraped_at": "2026-12-24T13:55:51+07:00",
+      "scraped_at": "2026-12-24T23:12:27+07:00",
       "confidence": "medium"
     },
     {
@@ -239,7 +239,7 @@
       "stop_loss": null,
       "note": "Welcome to Phillip Sekuritas Indonesia --> --> 021-57900900 [email protected] Open An Account Single button Language English Indonesian --> --> Tentang Kami Tentang Kami Profil Sejarah Jaringan Global",
       "source_url": "https://www.phillip.co.id/",
-      "scraped_at": "2026-12-24T13:55:52+07:00",
+      "scraped_at": "2026-12-24T23:12:28+07:00",
       "confidence": "low"
     },
     {
@@ -1051,6 +1051,36 @@
       "source_url": "https://shinhansekuritas.co.id/file/outlook/Looking-at-Indonesia-Investment-Opportunities-in-the-Dynamic-World.pdf",
       "scraped_at": "2026-12-24T13:56:02+07:00",
       "confidence": "medium"
+    },
+    {
+      "id": "7ea01e953d8d",
+      "date": "2026-12-24",
+      "source": "yt_kaf",
+      "source_name": "KAF Sekuritas Indonesia",
+      "ticker": "MID",
+      "action": "N/A",
+      "price": null,
+      "target": null,
+      "stop_loss": null,
+      "note": "YT: MID WEEK OUTLOOK",
+      "source_url": "https://www.youtube.com/watch?v=0uKVUaJHJ4M",
+      "scraped_at": "2026-12-24T23:13:00+07:00",
+      "confidence": "low"
+    },
+    {
+      "id": "b21efda1bca7",
+      "date": "2026-12-24",
+      "source": "yt_kaf",
+      "source_name": "KAF Sekuritas Indonesia",
+      "ticker": "WEEK",
+      "action": "N/A",
+      "price": null,
+      "target": null,
+      "stop_loss": null,
+      "note": "YT: MID WEEK OUTLOOK",
+      "source_url": "https://www.youtube.com/watch?v=0uKVUaJHJ4M",
+      "scraped_at": "2026-12-24T23:13:00+07:00",
+      "confidence": "low"
     },
     {
       "id": "8994760265aa",
@@ -2174,7 +2204,7 @@
       "stop_loss": null,
       "note": "YT: Valuasi GOTO Setelah Cetak Profit Pertama, Lucurkan GOTO AI, dan Buyback Rp3,5 T",
       "source_url": "https://www.youtube.com/watch?v=AekYGZUgAxg",
-      "scraped_at": "2026-12-23T23:23:02+07:00",
+      "scraped_at": "2026-12-24T23:12:56+07:00",
       "confidence": "low"
     },
     {
@@ -2189,7 +2219,7 @@
       "stop_loss": null,
       "note": "YT: 투자의 미래를 발견, 미래에셋증권 MAPS #Shorts",
       "source_url": "https://www.youtube.com/watch?v=Qg1F8bScAcw",
-      "scraped_at": "2026-12-23T23:23:02+07:00",
+      "scraped_at": "2026-12-24T23:12:57+07:00",
       "confidence": "low"
     },
     {
@@ -2204,7 +2234,7 @@
       "stop_loss": null,
       "note": "YT: BRPT Pimpin Grup Prajogo Topang IHSG, Kok Masih Merah?",
       "source_url": "https://www.youtube.com/watch?v=uO5McuYMdsI",
-      "scraped_at": "2026-12-23T23:23:03+07:00",
+      "scraped_at": "2026-12-24T23:12:59+07:00",
       "confidence": "low"
     },
     {
@@ -2219,7 +2249,7 @@
       "stop_loss": null,
       "note": "YT: 🔴 Jelang Liburan Panjang, IHSG Masih Melawan! Ada Apa dengan Saham Grup Prajogo? | TIGER INSIGHTS",
       "source_url": "https://www.youtube.com/watch?v=UDxUDLUmVC0",
-      "scraped_at": "2026-12-23T23:23:03+07:00",
+      "scraped_at": "2026-12-24T23:12:59+07:00",
       "confidence": "low"
     },
     {
@@ -2234,7 +2264,7 @@
       "stop_loss": null,
       "note": "YT: Duet Maut Pasar: Rupiah Rp18.420 &Yield SBN Bertahan di 8,1%!",
       "source_url": "https://www.youtube.com/watch?v=Z8c2M9dn9VI",
-      "scraped_at": "2026-12-23T23:23:03+07:00",
+      "scraped_at": "2026-12-24T23:13:00+07:00",
       "confidence": "low"
     },
     {
@@ -3584,7 +3614,7 @@
       "stop_loss": null,
       "note": "YT: 스마트 SCM(공급망 관리), 진화의 시대 #대한항공 #팬오션｜애널리스트리포트｜2026.12.22(화)",
       "source_url": "https://www.youtube.com/watch?v=xFIsb7XRQYU",
-      "scraped_at": "2026-12-23T23:23:02+07:00",
+      "scraped_at": "2026-12-24T23:12:57+07:00",
       "confidence": "low"
     },
     {
@@ -3599,7 +3629,7 @@
       "stop_loss": null,
       "note": "YT: 🔴 IHSG Stagnan, Blue Chip & Big Banks Berpotensi Lanjutkan Momentum? | TIGER INSIGHTS",
       "source_url": "https://www.youtube.com/watch?v=ylKWxxY43wI",
-      "scraped_at": "2026-12-23T23:23:03+07:00",
+      "scraped_at": "2026-12-24T23:12:59+07:00",
       "confidence": "low"
     },
     {
@@ -3644,7 +3674,7 @@
       "stop_loss": null,
       "note": "YT: Rights Issue PACK 2027: Jadwal, Rasio, dan Risiko Dilusi",
       "source_url": "https://www.youtube.com/watch?v=u-_ArC8VDdE",
-      "scraped_at": "2026-12-23T23:23:04+07:00",
+      "scraped_at": "2026-12-24T23:13:00+07:00",
       "confidence": "low"
     },
     {
@@ -3659,7 +3689,7 @@
       "stop_loss": null,
       "note": "YT: market update 22 Dec 2026, Dividen BBRI & BMRI Cum Date 30 Desember, IHSG Hari Ini Melemah",
       "source_url": "https://www.youtube.com/watch?v=HG0OnNCfohI",
-      "scraped_at": "2026-12-23T23:23:04+07:00",
+      "scraped_at": "2026-12-24T23:13:00+07:00",
       "confidence": "low"
     },
     {
@@ -3674,7 +3704,7 @@
       "stop_loss": null,
       "note": "YT: market update 22 Dec 2026, Dividen BBRI & BMRI Cum Date 30 Desember, IHSG Hari Ini Melemah",
       "source_url": "https://www.youtube.com/watch?v=HG0OnNCfohI",
-      "scraped_at": "2026-12-23T23:23:04+07:00",
+      "scraped_at": "2026-12-24T23:13:00+07:00",
       "confidence": "low"
     },
     {
@@ -4904,7 +4934,7 @@
       "stop_loss": null,
       "note": "Hartadinata Abadi (HRTA IJ)   BUY / TP: IDR:2,500 (+90.8%)   Analyst: Erdji Herlando <br style=\"font-family: Arial, Verdana, sans-serif; font-siz",
       "source_url": "https://www.yuanta.co.id/",
-      "scraped_at": "2026-12-24T13:55:52+07:00",
+      "scraped_at": "2026-12-24T23:12:26+07:00",
       "confidence": "medium"
     },
     {
@@ -4919,7 +4949,7 @@
       "stop_loss": null,
       "note": "YT: 🔴 IHSG Ditutup Menguat & Transaksi Naik! Efek Rebalancing atau Rebound Sesaat? | TIGER INSIGHTS",
       "source_url": "https://www.youtube.com/watch?v=ONtpqOKQxCA",
-      "scraped_at": "2026-12-23T23:23:03+07:00",
+      "scraped_at": "2026-12-24T23:12:59+07:00",
       "confidence": "low"
     },
     {
@@ -4934,7 +4964,7 @@
       "stop_loss": null,
       "note": "YT: Sanksi Ditunda, Tenggat Tetap!Bagaimana Nasib 83 Emiten BEI Ini?",
       "source_url": "https://www.youtube.com/watch?v=VSWF7zSu2yE",
-      "scraped_at": "2026-12-23T23:23:03+07:00",
+      "scraped_at": "2026-12-24T23:13:00+07:00",
       "confidence": "low"
     },
     {
@@ -4949,7 +4979,7 @@
       "stop_loss": null,
       "note": "YT: IHSG Hari Ini: 14 Saham Keluar FTSE, TBIG Turun BRIS Naik",
       "source_url": "https://www.youtube.com/watch?v=Aq5aFKhvOBg",
-      "scraped_at": "2026-12-23T23:23:04+07:00",
+      "scraped_at": "2026-12-24T23:13:00+07:00",
       "confidence": "low"
     },
     {
@@ -4964,7 +4994,7 @@
       "stop_loss": null,
       "note": "YT: IHSG Hari Ini: 14 Saham Keluar FTSE, TBIG Turun BRIS Naik",
       "source_url": "https://www.youtube.com/watch?v=Aq5aFKhvOBg",
-      "scraped_at": "2026-12-23T23:23:04+07:00",
+      "scraped_at": "2026-12-24T23:13:00+07:00",
       "confidence": "low"
     },
     {
@@ -4979,7 +5009,7 @@
       "stop_loss": null,
       "note": "YT: IHSG Hari Ini: 14 Saham Keluar FTSE, TBIG Turun BRIS Naik",
       "source_url": "https://www.youtube.com/watch?v=Aq5aFKhvOBg",
-      "scraped_at": "2026-12-23T23:23:04+07:00",
+      "scraped_at": "2026-12-24T23:13:00+07:00",
       "confidence": "low"
     },
     {
@@ -6104,7 +6134,7 @@
       "stop_loss": null,
       "note": "YT: PT Folago Global Nusantara Tbk (IRSX) resmi meluncurkan Folara AI!",
       "source_url": "https://www.youtube.com/watch?v=0nfHL7xi70c",
-      "scraped_at": "2026-12-23T23:23:02+07:00",
+      "scraped_at": "2026-12-24T23:12:56+07:00",
       "confidence": "low"
     },
     {
@@ -6119,7 +6149,7 @@
       "stop_loss": null,
       "note": "YT: PT Folago Global Nusantara Tbk (IRSX) resmi meluncurkan Folara AI!",
       "source_url": "https://www.youtube.com/watch?v=0nfHL7xi70c",
-      "scraped_at": "2026-12-23T23:23:02+07:00",
+      "scraped_at": "2026-12-24T23:12:56+07:00",
       "confidence": "low"
     },
     {
@@ -6134,7 +6164,7 @@
       "stop_loss": null,
       "note": "YT: 2027년 글로벌 IT·인프라｜2027리서치포럼｜2026.12.18(금)",
       "source_url": "https://www.youtube.com/watch?v=aSqH7mFuNlQ",
-      "scraped_at": "2026-12-23T23:23:02+07:00",
+      "scraped_at": "2026-12-24T23:12:57+07:00",
       "confidence": "low"
     },
     {
@@ -7469,7 +7499,7 @@
       "stop_loss": null,
       "note": "YT: IHSG Hari Ini Turun, TRGU dan AREA Malah Naik 25% Lebih",
       "source_url": "https://www.youtube.com/watch?v=ZoahjrsL8gE",
-      "scraped_at": "2026-12-23T23:23:04+07:00",
+      "scraped_at": "2026-12-24T23:13:00+07:00",
       "confidence": "low"
     },
     {
@@ -7484,7 +7514,7 @@
       "stop_loss": null,
       "note": "YT: IHSG Hari Ini Turun, TRGU dan AREA Malah Naik 25% Lebih",
       "source_url": "https://www.youtube.com/watch?v=ZoahjrsL8gE",
-      "scraped_at": "2026-12-23T23:23:04+07:00",
+      "scraped_at": "2026-12-24T23:13:00+07:00",
       "confidence": "low"
     }
   ]
