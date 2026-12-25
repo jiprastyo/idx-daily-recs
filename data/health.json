@@ -6,8 +6,8 @@
     "records": 2,
     "error": null,
     "notes": [],
-    "last_run": "2026-12-24T23:12:25+07:00",
-    "last_ok": "2026-12-24T23:12:25+07:00"
+    "last_run": "2026-12-25T14:15:24+07:00",
+    "last_ok": "2026-12-25T14:15:24+07:00"
   },
   "artha": {
     "name": "Artha Sekuritas Indonesia",
@@ -16,8 +16,8 @@
     "records": 9,
     "error": null,
     "notes": [],
-    "last_run": "2026-12-24T23:12:25+07:00",
-    "last_ok": "2026-12-24T23:12:25+07:00"
+    "last_run": "2026-12-25T14:15:24+07:00",
+    "last_ok": "2026-12-25T14:15:24+07:00"
   },
   "binaartha": {
     "name": "Binaartha Sekuritas",
@@ -26,8 +26,8 @@
     "records": 0,
     "error": null,
     "notes": [],
-    "last_run": "2026-12-24T23:12:25+07:00",
-    "last_ok": "2026-12-24T23:12:25+07:00"
+    "last_run": "2026-12-25T14:15:24+07:00",
+    "last_ok": "2026-12-25T14:15:24+07:00"
   },
   "cgs": {
     "name": "CGS International Sekuritas Indonesia",
@@ -36,17 +36,17 @@
     "records": 0,
     "error": null,
     "notes": [],
-    "last_run": "2026-12-24T23:12:25+07:00",
-    "last_ok": "2026-12-24T23:12:25+07:00"
+    "last_run": "2026-12-25T14:15:24+07:00",
+    "last_ok": "2026-12-25T14:15:24+07:00"
   },
   "evergreen": {
     "name": "Evergreen Sekuritas Indonesia",
     "category": "html",
     "status": "failed",
     "records": 0,
-    "error": "ConnectTimeout: HTTPSConnectionPool(host='evergreensekuritas.co.id', port=443): Max retries exceeded with url: /news/riset (Caused by ConnectTimeoutError(<HTTPSConnection(host='evergreensekuritas.co.id', port=443) at 0x7f63d832f910>, 'Connection to evergreensekuritas.co.id timed out. (connect timeout=30)'))",
+    "error": "ConnectTimeout: HTTPSConnectionPool(host='evergreensekuritas.co.id', port=443): Max retries exceeded with url: /news/riset (Caused by ConnectTimeoutError(<HTTPSConnection(host='evergreensekuritas.co.id', port=443) at 0x7f4870464190>, 'Connection to evergreensekuritas.co.id timed out. (connect timeout=30)'))",
     "notes": [],
-    "last_run": "2026-12-24T23:12:25+07:00",
+    "last_run": "2026-12-25T14:15:24+07:00",
     "last_ok": "2026-12-23T13:47:36+07:00"
   },
   "kbvalbury": {
@@ -56,8 +56,8 @@
     "records": 1,
     "error": null,
     "notes": [],
-    "last_run": "2026-12-24T23:12:25+07:00",
-    "last_ok": "2026-12-24T23:12:25+07:00"
+    "last_run": "2026-12-25T14:15:24+07:00",
+    "last_ok": "2026-12-25T14:15:24+07:00"
   },
   "kiwoom": {
     "name": "Kiwoom Sekuritas Indonesia",
@@ -66,8 +66,8 @@
     "records": 1,
     "error": null,
     "notes": [],
-    "last_run": "2026-12-24T23:12:25+07:00",
-    "last_ok": "2026-12-24T23:12:25+07:00"
+    "last_run": "2026-12-25T14:15:24+07:00",
+    "last_ok": "2026-12-25T14:15:24+07:00"
   },
   "maybank": {
     "name": "Maybank Sekuritas Indonesia",
@@ -76,8 +76,8 @@
     "records": 0,
     "error": null,
     "notes": [],
-    "last_run": "2026-12-24T23:12:25+07:00",
-    "last_ok": "2026-12-24T23:12:25+07:00"
+    "last_run": "2026-12-25T14:15:24+07:00",
+    "last_ok": "2026-12-25T14:15:24+07:00"
   },
   "mega": {
     "name": "Mega Capital Sekuritas",
@@ -86,7 +86,7 @@
     "records": 0,
     "error": "ConnectionError: HTTPSConnectionPool(host='www.megasekuritas.id', port=443): Max retries exceeded with url: /research.asp (Caused by NewConnectionError(\"HTTPSConnection(host='www.megasekuritas.id', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
     "notes": [],
-    "last_run": "2026-12-24T23:12:25+07:00",
+    "last_run": "2026-12-25T14:15:24+07:00",
     "last_ok": "2026-11-20T14:54:45+07:00"
   },
   "minnapadi": {
@@ -96,8 +96,8 @@
     "records": 0,
     "error": null,
     "notes": [],
-    "last_run": "2026-12-24T23:12:25+07:00",
-    "last_ok": "2026-12-24T23:12:25+07:00"
+    "last_run": "2026-12-25T14:15:24+07:00",
+    "last_ok": "2026-12-25T14:15:24+07:00"
   },
   "mnc": {
     "name": "MNC Sekuritas",
@@ -106,7 +106,7 @@
     "records": 0,
     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.mncsekuritas.id/category/2/",
     "notes": [],
-    "last_run": "2026-12-24T23:12:25+07:00",
+    "last_run": "2026-12-25T14:15:24+07:00",
     "last_ok": "2026-11-24T17:34:53+07:00"
   },
   "most": {
@@ -116,17 +116,17 @@
     "records": 0,
     "error": "ConnectionError: HTTPSConnectionPool(host='www.most.co.id', port=443): Max retries exceeded with url: /riset (Caused by NameResolutionError(\"HTTPSConnection(host='www.most.co.id', port=443): Failed to resolve 'www.most.co.id' ([Errno -2] Name or service not known)\"))",
     "notes": [],
-    "last_run": "2026-12-24T23:12:25+07:00",
+    "last_run": "2026-12-25T14:15:24+07:00",
     "last_ok": null
   },
   "nh": {
     "name": "NH Korindo Sekuritas Indonesia",
     "category": "html",
-    "status": "ok",
-    "records": 1,
-    "error": null,
+    "status": "failed",
+    "records": 0,
+    "error": "ConnectTimeout: HTTPSConnectionPool(host='www.nhis.co.id', port=443): Max retries exceeded with url: /id/research/riset-reguler/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.nhis.co.id', port=443) at 0x7f48745fc610>, 'Connection to www.nhis.co.id timed out. (connect timeout=30)'))",
     "notes": [],
-    "last_run": "2026-12-24T23:12:25+07:00",
+    "last_run": "2026-12-25T14:15:24+07:00",
     "last_ok": "2026-12-24T23:12:25+07:00"
   },
   "ocbc": {
@@ -136,8 +136,8 @@
     "records": 0,
     "error": null,
     "notes": [],
-    "last_run": "2026-12-24T23:12:25+07:00",
-    "last_ok": "2026-12-24T23:12:25+07:00"
+    "last_run": "2026-12-25T14:15:24+07:00",
+    "last_ok": "2026-12-25T14:15:24+07:00"
   },
   "panin": {
     "name": "Panin Sekuritas Tbk",
@@ -146,8 +146,8 @@
     "records": 0,
     "error": null,
     "notes": [],
-    "last_run": "2026-12-24T23:12:25+07:00",
-    "last_ok": "2026-12-24T23:12:25+07:00"
+    "last_run": "2026-12-25T14:15:24+07:00",
+    "last_ok": "2026-12-25T14:15:24+07:00"
   },
   "phillip": {
     "name": "Phillip Sekuritas Indonesia",
@@ -156,8 +156,8 @@
     "records": 1,
     "error": null,
     "notes": [],
-    "last_run": "2026-12-24T23:12:25+07:00",
-    "last_ok": "2026-12-24T23:12:25+07:00"
+    "last_run": "2026-12-25T14:15:24+07:00",
+    "last_ok": "2026-12-25T14:15:24+07:00"
   },
   "phintraco": {
     "name": "Phintraco Sekuritas",
@@ -166,17 +166,17 @@
     "records": 0,
     "error": null,
     "notes": [],
-    "last_run": "2026-12-24T23:12:25+07:00",
-    "last_ok": "2026-12-24T23:12:25+07:00"
+    "last_run": "2026-12-25T14:15:24+07:00",
+    "last_ok": "2026-12-25T14:15:24+07:00"
   },
   "reliance": {
     "name": "Reliance Sekuritas Indonesia Tbk",
     "category": "pdf",
     "status": "failed",
     "records": 0,
-    "error": "ConnectTimeout: HTTPSConnectionPool(host='reliancesekuritas.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='reliancesekuritas.com', port=443) at 0x7f63d83395d0>, 'Connection to reliancesekuritas.com timed out. (connect timeout=30)'))",
+    "error": "ConnectTimeout: HTTPSConnectionPool(host='reliancesekuritas.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='reliancesekuritas.com', port=443) at 0x7f4870465d50>, 'Connection to reliancesekuritas.com timed out. (connect timeout=30)'))",
     "notes": [],
-    "last_run": "2026-12-24T23:12:25+07:00",
+    "last_run": "2026-12-25T14:15:24+07:00",
     "last_ok": "2026-12-23T13:47:36+07:00"
   },
   "samuel": {
@@ -186,7 +186,7 @@
     "records": 0,
     "error": "HTTPError: 403 Client Error: Forbidden for url: https://samuel.co.id/research-reports/",
     "notes": [],
-    "last_run": "2026-12-24T23:12:25+07:00",
+    "last_run": "2026-12-25T14:15:24+07:00",
     "last_ok": "2026-12-24T13:55:49+07:00"
   },
   "sf": {
@@ -196,8 +196,8 @@
     "records": 0,
     "error": null,
     "notes": [],
-    "last_run": "2026-12-24T23:12:25+07:00",
-    "last_ok": "2026-12-24T23:12:25+07:00"
+    "last_run": "2026-12-25T14:15:24+07:00",
+    "last_ok": "2026-12-25T14:15:24+07:00"
   },
   "shinhan": {
     "name": "Shinhan Sekuritas Indonesia",
@@ -206,7 +206,7 @@
     "records": 0,
     "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
     "notes": [],
-    "last_run": "2026-12-24T23:12:25+07:00",
+    "last_run": "2026-12-25T14:15:24+07:00",
     "last_ok": "2026-12-24T13:55:49+07:00"
   },
   "sucor": {
@@ -216,7 +216,7 @@
     "records": 0,
     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sucorsekuritas.com/product/research/",
     "notes": [],
-    "last_run": "2026-12-24T23:12:25+07:00",
+    "last_run": "2026-12-25T14:15:24+07:00",
     "last_ok": "2026-12-22T23:31:18+07:00"
   },
   "uob": {
@@ -226,8 +226,8 @@
     "records": 0,
     "error": null,
     "notes": [],
-    "last_run": "2026-12-24T23:12:25+07:00",
-    "last_ok": "2026-12-24T23:12:25+07:00"
+    "last_run": "2026-12-25T14:15:24+07:00",
+    "last_ok": "2026-12-25T14:15:24+07:00"
   },
   "verdhana": {
     "name": "Verdhana Sekuritas Indonesia",
@@ -236,7 +236,7 @@
     "records": 0,
     "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
     "notes": [],
-    "last_run": "2026-12-24T23:12:25+07:00",
+    "last_run": "2026-12-25T14:15:24+07:00",
     "last_ok": "2026-12-15T13:17:19+07:00"
   },
   "victoria": {
@@ -246,8 +246,8 @@
     "records": 0,
     "error": null,
     "notes": [],
-    "last_run": "2026-12-24T23:12:25+07:00",
-    "last_ok": "2026-12-24T23:12:25+07:00"
+    "last_run": "2026-12-25T14:15:24+07:00",
+    "last_ok": "2026-12-25T14:15:24+07:00"
   },
   "waterfront": {
     "name": "Waterfront Sekuritas Indonesia",
@@ -256,8 +256,8 @@
     "records": 0,
     "error": null,
     "notes": [],
-    "last_run": "2026-12-24T23:12:25+07:00",
-    "last_ok": "2026-12-24T23:12:25+07:00"
+    "last_run": "2026-12-25T14:15:24+07:00",
+    "last_ok": "2026-12-25T14:15:24+07:00"
   },
   "x": {
     "name": "X sources (optional)",
@@ -266,7 +266,7 @@
     "records": 0,
     "error": "run with --with-x (local xurl + credentials)",
     "notes": [],
-    "last_run": "2026-12-24T23:12:25+07:00",
+    "last_run": "2026-12-25T14:15:24+07:00",
     "last_ok": "2026-08-01T15:29:59+07:00"
   },
   "yt_bni": {
@@ -278,68 +278,80 @@
     "notes": [
       "channel_resolve_failed"
     ],
-    "last_run": "2026-12-24T23:13:00+07:00",
-    "last_ok": "2026-12-24T23:13:00+07:00"
+    "last_run": "2026-12-25T14:15:57+07:00",
+    "last_ok": "2026-12-25T14:15:57+07:00"
   },
   "yt_kaf": {
     "name": "KAF Sekuritas Indonesia",
     "category": "social",
-    "status": "ok",
-    "records": 20,
+    "status": "no_new",
+    "records": 0,
     "error": null,
-    "notes": [],
-    "last_run": "2026-12-24T23:13:00+07:00",
-    "last_ok": "2026-12-24T23:13:00+07:00"
+    "notes": [
+      "feed_error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCzbxkL6zGPTUpcOooSnrR_A"
+    ],
+    "last_run": "2026-12-25T14:15:57+07:00",
+    "last_ok": "2026-12-25T14:15:57+07:00"
   },
   "yt_maybank": {
     "name": "Maybank Sekuritas Indonesia",
     "category": "social",
-    "status": "ok",
-    "records": 4,
+    "status": "no_new",
+    "records": 0,
     "error": null,
-    "notes": [],
-    "last_run": "2026-12-24T23:13:00+07:00",
-    "last_ok": "2026-12-24T23:13:00+07:00"
+    "notes": [
+      "feed_error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCFksOT5tNT48qUGaq9zOiHw"
+    ],
+    "last_run": "2026-12-25T14:15:57+07:00",
+    "last_ok": "2026-12-25T14:15:57+07:00"
   },
   "yt_mirae": {
     "name": "Mirae Asset Sekuritas Indonesia",
     "category": "social",
-    "status": "ok",
-    "records": 3,
+    "status": "no_new",
+    "records": 0,
     "error": null,
-    "notes": [],
-    "last_run": "2026-12-24T23:13:00+07:00",
-    "last_ok": "2026-12-24T23:13:00+07:00"
+    "notes": [
+      "feed_error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCZS9wEZ4itPbBZk_sqccXfw"
+    ],
+    "last_run": "2026-12-25T14:15:57+07:00",
+    "last_ok": "2026-12-25T14:15:57+07:00"
   },
   "yt_phillip": {
     "name": "Phillip Sekuritas Indonesia",
     "category": "social",
-    "status": "ok",
-    "records": 4,
+    "status": "no_new",
+    "records": 0,
     "error": null,
-    "notes": [],
-    "last_run": "2026-12-24T23:13:00+07:00",
-    "last_ok": "2026-12-24T23:13:00+07:00"
+    "notes": [
+      "feed_error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCadyLyBGprGcbJzuNuqVUDA"
+    ],
+    "last_run": "2026-12-25T14:15:57+07:00",
+    "last_ok": "2026-12-25T14:15:57+07:00"
   },
   "yt_rhb": {
     "name": "RHB Sekuritas Indonesia",
     "category": "social",
-    "status": "ok",
-    "records": 5,
+    "status": "no_new",
+    "records": 0,
     "error": null,
-    "notes": [],
-    "last_run": "2026-12-24T23:13:00+07:00",
-    "last_ok": "2026-12-24T23:13:00+07:00"
+    "notes": [
+      "feed_error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCUpT-QzmhvX7o5gaVTETqqA"
+    ],
+    "last_run": "2026-12-25T14:15:57+07:00",
+    "last_ok": "2026-12-25T14:15:57+07:00"
   },
   "yt_sinarmas": {
     "name": "Sinarmas Sekuritas",
     "category": "social",
-    "status": "ok",
-    "records": 4,
+    "status": "no_new",
+    "records": 0,
     "error": null,
-    "notes": [],
-    "last_run": "2026-12-24T23:13:00+07:00",
-    "last_ok": "2026-12-24T23:13:00+07:00"
+    "notes": [
+      "feed_error: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCDMD0mwkcz9pe-3rnmbn9WQ"
+    ],
+    "last_run": "2026-12-25T14:15:57+07:00",
+    "last_ok": "2026-12-25T14:15:57+07:00"
   },
   "yuanta": {
     "name": "Yuanta Sekuritas Indonesia",
@@ -348,7 +360,7 @@
     "records": 4,
     "error": null,
     "notes": [],
-    "last_run": "2026-12-24T23:12:25+07:00",
-    "last_ok": "2026-12-24T23:12:25+07:00"
+    "last_run": "2026-12-25T14:15:24+07:00",
+    "last_ok": "2026-12-25T14:15:24+07:00"
   }
 }
